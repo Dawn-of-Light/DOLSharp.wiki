@@ -1,1 +1,1 @@
-Test Footer
+Dawn of Light - DOL Server - http://www.dolserver.net
