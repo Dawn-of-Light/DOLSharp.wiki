@@ -1,1 +1,1 @@
-Welcome to the DOLSharp wiki!
+Welcome to the DOL Server wiki!
