@@ -4,6 +4,24 @@ The serverconfig.xml file is located in your DOL server "config" directory, this
 
 ## Server Basic Parameters
 
+    <ServerName>Test Server</ServerName>
+    <ServerNameShort>TESTSERVER</ServerNameShort>
+    <AutoAccountCreation>True</AutoAccountCreation>
+    <GameType>Normal</GameType>
+    <CheatLoggerName>cheats</CheatLoggerName>
+    <GMActionLoggerName>gmactions</GMActionLoggerName>
+    <InvalidNamesFile>./config/invalidnames.txt</InvalidNamesFile>
+
++ *&lt;ServerName&gt;* and *&lt;ServerNameShort&gt;* are pretty much straight forward.
+
++ *&lt;AutoAccountCreation&gt;* enable Creation of Player Account when they first Login with an new Account Name, using password provided as default password. (can be later changed with in-game **/password** command)
+
++ *&lt;GameType&gt;* can change the default rules set of the server. You can choose along "Normal", "Casual", "Roleplay", "PvE", "PvP", "Test" pre-defined rules set.
+
++ *&lt;CheatLoggerName&gt;* and *&lt;GMActionLoggerName&gt;* set the name of Log4j backend for specific Cheat Detected Actions or Privileged Account Actions.
+
++ *&lt;InvalidNamesFile&gt;* is the path to a text file containing line-separated Forbidden Name Constraints (can support Regular Expression by encapsulating constraint in **/**), this file is checked for Player Creation Names or Last Names setting in game.
+
 ## Socket Listening Parameters
 
     <IP>0.0.0.0</IP>
@@ -17,9 +35,9 @@ The serverconfig.xml file is located in your DOL server "config" directory, this
     // this can be disabled most of the time
     <EnableUPnP>True</EnableUPnP>
 
-The only parameters really needed here are "&lt;IP&gt;", "&lt;Port&gt;", "&lt;UdpIP&gt;", "&lt;UdpPort&gt;", these are meant to initialize socket listening for player packets, Set them accordingly to your Firewall Settings.
+The only parameters really needed here are *&lt;IP&gt;*, *&lt;Port&gt;*, *&lt;UdpIP&gt;*, *&lt;UdpPort&gt;*, these are meant to initialize socket listening for player packets, Set them accordingly to your Firewall Settings.
 
-Other Parameters are meant for future use in case DOL Server implements multi-instances feature running a cluster farm of servers each one running a subset of Regions.
+Other Parameters are meant for future use in case DOL Server implements multi-instances feature running a clustered farm of servers, each one running a subset of Regions.
 
 ## Data Backend Parameters
 
