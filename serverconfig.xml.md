@@ -16,7 +16,7 @@ The serverconfig.xml file is located in your DOL server "config" directory, this
 
 + *&lt;AutoAccountCreation&gt;* enable Creation of Player Account when they first Login with an new Account Name, using password provided as default password. (can be later changed with in-game **/password** command)
 
-+ *&lt;GameType&gt;* can change the default rules set of the server. You can choose along "Normal", "Casual", "Roleplay", "PvE", "PvP", "Test" pre-defined rules set.
++ *&lt;GameType&gt;* can change the default rules set of the server. You can choose along **Normal**, **Casual**, **Roleplay**, **PvE**, **PvP**, **Test** pre-defined rules set.
 
 + *&lt;CheatLoggerName&gt;* and *&lt;GMActionLoggerName&gt;* set the name of Log4j backend for specific Cheat Detected Actions or Privileged Account Actions.
 
@@ -39,6 +39,15 @@ The only parameters really needed here are *&lt;IP&gt;*, *&lt;Port&gt;*, *&lt;Ud
 
 Other Parameters are meant for future use in case DOL Server implements multi-instances feature running a clustered farm of servers, each one running a subset of Regions.
 
-## Data Backend Parameters
+## Data Base Backend Parameters
+
+    <DBType>MYSQL</DBType>
+    <DBConnectionString>Server=localhost;Port=3306;Database=DOLDATABASE;User ID=DOLUSER;Password=DOLPASSWORD;Treat Tiny As Boolean=False</DBConnectionString>
+    <DBAutosave>True</DBAutosave>
+    <DBAutosaveInterval>10</DBAutosaveInterval>
+
++ *&lt;DBType&gt;* and *&lt;DBConnectionString&gt;* is described in the [[Database|Database]] topic, you can refer to the MySQL or SQLite documentation for Connection String syntax.
+
++ *&lt;DBAutosave&gt;* and *&lt;DBAutosaveInterval&gt;* enable a specific Timer Thread in Game Server that run periodic data objects update in Database, this can prevent losing too much data after an unexpected shutdown, only very few objects are saved through this Timer (GamePlayer / Inventory Mostly) other world static objects are written to database when they are updated in runtime.
 
 ## Dynamic Scripts / External Library References
