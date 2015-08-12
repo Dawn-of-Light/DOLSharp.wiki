@@ -51,3 +51,21 @@ Other Parameters are meant for future use in case DOL Server implements multi-in
 + *&lt;DBAutosave&gt;* and *&lt;DBAutosaveInterval&gt;* enable a specific Timer Thread in Game Server that run periodic data objects update in Database, this can prevent losing too much data after an unexpected shutdown, only very few objects are saved through this Timer (GamePlayer / Inventory Mostly) other world static objects are written to database when they are updated in runtime.
 
 ## Dynamic Scripts / External Library References
+
+    <ScriptCompilationTarget>./lib/GameServerScripts.dll</ScriptCompilationTarget>
+    <ScriptAssemblies>System.dll,log4net.dll,System.Xml.dll</ScriptAssemblies>
+
+Dawn Of Light support Dynamic Script compilation at server Startup, it gather all C# file in the **./scripts** directory and build the *GameServerScripts.dll* to allow for Core extensions without needing all the build chain.
+
++ *&lt;ScriptCompilationTarget&gt;* set the path where to write the resulting Game Server Scripts Binary
+
++ *&lt;ScriptAssemblies&gt;* lists the Assemblies needed to successfully compile Game Server Scripts, if you add any custom file, to the scripts directory, needing an external libraries this is the place to set the dependencies. (By default Compilation will use all DLL Binaries present in **./lib** directory as referenced assemblies)
+
+## Custom Parameters
+
+    <LogConfigFile>./config/logconfig.xml</LogConfigFile>
+    <CpuUse>4</CpuUse>
+
++ *&lt;LogConfigFile&gt;* set the path to your Custom Log4j configuration file, you can filter server output log in there and change the default rotation constraints.
+
++ *&lt;CpuUse&gt;* set the number of Game Timer Threads to use for server Runtime, Game Timers are shared accross Game Regions to keep a Mono-Thread Behavior for each area of the game. If you restraint your world to only 1 or 2 Regions, or have all your players gathered in the same area you won't be able to take advantage of Game Timer Threading...
