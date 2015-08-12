@@ -5,7 +5,7 @@ Dawn of Light Server Support two Database Backend:
 The Database implementation rely mostly on Insert/Update/Select/Delete statements for runtime
 Database Schema Initialization and Upgrade need Create Table/Alter Table/Create Indexes/Drop Indexes/Create Unique Constraint/Drop Unique Constraints statements, SQLite is unable to handle Alter Table statements it won't support Automatic Schema Upgrade
 
-You can switch backend by editing [serverconfig.xml|serverconfig.xml]
+You can switch backend by editing [[serverconfig.xml|serverconfig.xml]]
 
 # MySQL
 
