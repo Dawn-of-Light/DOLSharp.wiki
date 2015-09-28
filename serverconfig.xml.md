@@ -59,7 +59,7 @@ Dawn Of Light support Dynamic Script compilation at server Startup, it gather al
 
 + *&lt;ScriptCompilationTarget&gt;* set the path where to write the resulting Game Server Scripts Binary
 
-+ *&lt;ScriptAssemblies&gt;* lists the Assemblies needed to successfully compile Game Server Scripts, if you add any custom file, to the scripts directory, needing an external libraries this is the place to set the dependencies. (By default Compilation will use all DLL Binaries present in **./lib** directory as referenced assemblies)
++ *&lt;ScriptAssemblies&gt;* lists the Assemblies needed to successfully compile Game Server Scripts, if you add any custom file to the scripts directory needing an external libraries this is the place to set the dependencies. (By default Game Server Scripts Compilation will use all DLL Binaries detected in **./lib** directory as referenced assemblies)
 
 ## Custom Parameters
 
@@ -68,4 +68,4 @@ Dawn Of Light support Dynamic Script compilation at server Startup, it gather al
 
 + *&lt;LogConfigFile&gt;* set the path to your Custom Log4j configuration file, you can filter server output log in there and change the default rotation constraints.
 
-+ *&lt;CpuUse&gt;* set the number of Game Timer Threads to use for server Runtime, Game Timers are shared accross Game Regions to keep a Mono-Thread Behavior for each area of the game. If you restraint your world to only 1 or 2 Regions, or have all your players gathered in the same area you won't be able to take advantage of Game Timer Threading...
++ *&lt;CpuUse&gt;* set the number of Game Timer Threads to use for server Runtime, Game Timers are shared accross Game Regions to keep a Mono-Thread Behavior for each area of the game. If you restraint your world to only 1 or 2 Regions, or have all your players gathered in the same area, you won't be able to take advantage of Game Timer Threading...
