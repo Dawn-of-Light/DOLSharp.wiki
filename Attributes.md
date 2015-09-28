@@ -37,6 +37,39 @@ _Warning_ : TableName has to be Unique through all Project, when building your o
 
 * **DatabaseUpdateAttribute**
 
-Usage : Target Classes implementing IDatabaseUpdater to be used as Database Migration Script on Server Startup. Update Methods will be triggered right after DOL Server finished registering _DataTable_ thus having all definitions available for migration.
+Usage : Targets Classes implementing IDatabaseUpdater to be used as Database Migration Script on Server Startup. Update Methods will be triggered right after DOL Server finished registering _DataTable_ thus having all definitions available for migration.
 
 _Warning_ : this can't be used for Table Definition Migration, if you change the DataObject of a Table you won't be able to match the previous columns values if they're not fields of the updated Runtime Object.
+
+    [DatabaseUpdate]
+    public class AutoXMLDatabaseUpdate : IDatabaseUpdater { }
+
+* **ServerPropertyAttribute**
+
+Usage : Targets public static fields, register the field in ServerProperty table allowing for user-customized values at Startup or Runtime. The main use of this Attribute is to create Configuration Values that can be fine tuned by servers Admin through a simple database Table.
+
+    [ServerProperty("startup", "starting_money", "Starting Money - Edit this to change the amount in copper of money new characters start the game with, max 214 plat", 0)]
+    public static long STARTING_MONEY;
+
+_Warning_ : The ServerProperty Key String has to be unique through all Project, the Category String is used to Group Values by common Theme.
+
+* **PropertyCalculatorAttribute**
+
+Usage : Targets Classes that implement IPropertyCalculator Interface, this allow to override default "Core" properties calculators with your own class, you can't add new PropertyCalculator this way except if it wasn't implemented in Core, Game Server Script Calculators will always replace "Core" Calculator on Startup if there is identical ID Match.
+
+    [PropertyCalculator(eProperty.SpellDamage)]
+    public class SpellDamagePercentCalculator : PropertyCalculator { }
+
+* **ServerRulesAttribute**
+
+Usage : Targets Classes that implement IServerRules Interface, this allow to override or extend default "Core" Server Rules with your own Ruleset implementation, the Ruleset Type can be changed in [[serverconfig.xml]], you cannot extend the hardcoded ruleset but you can implement missing ones or override existing ones...
+
+    [ServerRules(eGameServerType.GST_Normal)]
+    public class NormalServerRules : AbstractServerRules { }
+
+* **RefreshCommandAttribute**
+
+Usage : Targets Static Methods that enable Data Cache refreshing, the Refresh Command Handler will search these attributes to give Privileged Players ability to rebuild cached collections. The targeted Method can return any object that will be displayed in user Log as string refresh status.
+
+    [RefreshCommandAttribute]
+    public static void InitRefreshCmdCache() { }
