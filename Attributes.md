@@ -73,3 +73,41 @@ Usage : Targets Static Methods that enable Data Cache refreshing, the Refresh Co
 
     [RefreshCommandAttribute]
     public static void InitRefreshCmdCache() { }
+
+* **CharacterClassAttribute**
+
+Usage : Targets Classes that implement ICharacterClass, it can override "Core" Character Classes to implement your own Character Class behavior.
+
+    [CharacterClassAttribute((int)eCharacterClass.Fighter, "Fighter", "Fighter")]
+    public class ClassFighter : CharacterClassBase { }
+
+
+* **NPCGuildScriptAttribute**
+
+Usage : Targets Classes derived from GameNPC, Match NPC GuildName Server-Wide against _NPCGuildScriptAttribute_ to auto-set NPC Class.
+
+    [NPCGuildScript("Acolyte Trainer", eRealm.Albion)]
+    public class AcolyteTrainer : GameTrainer { }
+
+_Warning_ : Multiple Script on a given Guild Name in the same Assembly can produce unexpected results.
+
+* **SpellHandlerAttribute**
+
+Usage : Targets Classes that implement ISpellHandler Interface to target specific Spell Behavior for a given SpellType. If this is used in Game Server Script it can override existing Spell Handlers, or extend existing ones from "Core".
+
+    [SpellHandlerAttribute("Bladeturn")]
+    public class BladeturnSpellHandler : SpellHandler { }
+
+* **PacketHandlerAttribute**
+
+Usage : Targets Classes that implement IPacketHandler Interface, Packet Handler are meant to handle received Client Packet and trigger according methods based on Packet Code and Player Status, using this Attribute in Game Server Script allows to override default Core Packet Handlers or even add Handler for unimplemented Packet Codes.
+
+    [PacketHandlerAttribute(PacketHandlerType.TCP, eClientPackets.DisbandFromGroup, "Disband From Group Request Handler", eClientStatus.PlayerInGame)]
+    public class DisbandFromGroupHandler : IPacketHandler { }
+
+* **PacketLibAttribute**
+
+Usage : Targets Classes that implement IPacketLib Interface, raw version is used to attach each PacketLib to the given Client Version, using this Attribute Handler in Game Server Script can be tricky as you would need to override all Client Versions and Base Class to implement most needed Send Packet Methods... It can still be used to fix some network code in a given Packet Lib Revision.
+
+    [PacketLib(1109, GameClient.eClientVersion.Version1109)]
+    public class PacketLib1109 : PacketLib1108
