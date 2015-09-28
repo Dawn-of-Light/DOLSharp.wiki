@@ -8,7 +8,7 @@
 
 ## Admin / Game Masters Topics : 
 
-+ [[ZonePointsGuide|Guide-for-ZonePoint]]
++ [[ZonePoints Guide|Guide-for-ZonePoint]]
 
 ## Coding Topics : 
 
