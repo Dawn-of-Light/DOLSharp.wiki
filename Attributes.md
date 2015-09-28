@@ -34,3 +34,9 @@ Usage : Targets Classes derived from DataObject, registering them as Database Ta
     public class TownCrierMessage : DataObject { }
 
 _Warning_ : TableName has to be Unique through all Project, when building your own module try to use some prefix to prevent collision.
+
+* **DatabaseUpdateAttribute**
+
+Usage : Target Classes implementing IDatabaseUpdater to be used as Database Migration Script on Server Startup. Update Methods will be triggered right after DOL Server finished registering _DataTable_ thus having all definitions available for migration.
+
+_Warning_ : this can't be used for Table Definition Migration, if you change the DataObject of a Table you won't be able to match the previous columns values if they're not fields of the updated Runtime Object.
