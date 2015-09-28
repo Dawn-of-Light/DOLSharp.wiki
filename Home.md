@@ -1,6 +1,6 @@
 Welcome to the DOL Server wiki!
 
-Topics :
+Getting Started Topics :
 
 + [[Database|Database]]
 + [[Server Config|serverconfig.xml]]
