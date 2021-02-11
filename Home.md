@@ -2,16 +2,16 @@
 
 ## Getting Started Topics :
 
-+ [[Database|Database]]
-+ [[Server Config|serverconfig.xml]]
-+ [[Game Server Scripts|GameServerScripts]]
++ [Database](Database)
++ [Server Config](serverconfig.xml)
++ [Game Server Scripts](GameServerScripts)
 
 ## Admin / Game Masters Topics : 
 
-+ [[ZonePoints Guide|Guide-for-ZonePoint]]
++ [ZonePoints Guide](Guide-for-ZonePoint)
 
 ## Coding Topics : 
 
-+ [[Attributes Handlers|Attributes]]
-+ [[Unit Testing|Unit Testing]]
-+ [[Git CLI Setup and Workflows|GitBashIntro]]
++ [Attributes Handlers](Attributes)
++ [Unit Testing](Unit-Testing)
++ [Git CLI Setup and Workflows](GitBashIntro)

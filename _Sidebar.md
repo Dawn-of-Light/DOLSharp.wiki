@@ -1,17 +1,17 @@
-[[/DOLLogo.png|Dawn of Light Wiki Home]](Home)
+[[[/DOLLogo.png|alt=Dawn of Light Wiki Home]]](Home)
 
-## Getting Started Topics :
+## Getting Started
 
 + [Database](Database)
-+ [serverconfig.xml](Server Config)
-+ [GameServerScripts](Game Server Scripts)
++ [Server Config](serverconfig.xml)
++ [Game Server Scripts](GameServerScripts)
 
-## Admin / Game Masters Topics : 
+## Admin / GM
 
-+ [Guide-for-ZonePoint](ZonePoints Guide)
++ [ZonePoints Guide](Guide-for-ZonePoint)
 
-## Coding Topics : 
+## Coding
 
-+ [Attributes](Attributes Handlers)
-+ [Unit Testing](Unit Testing)
-+ [GitBashIntro](Git CLI Setup and Workflows)
++ [Attributes Handlers](Attributes)
++ [Unit Testing](Unit-Testing)
++ [Git CLI Setup and Workflows](GitBashIntro)
