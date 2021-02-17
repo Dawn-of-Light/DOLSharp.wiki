@@ -43,6 +43,7 @@ In general you can also use GUI tools for it, however in my opinion they hide to
 `git status`: shows open merges and (un)staged files  
 `git log [--oneline]`: shows commit history  
 `git diff <commit>`: shows the difference to \<commit\>  
+`git reflog`: show all your actions on the current (local) repo  
 
 [[/GitLayers.png|Git Layers]]
 
@@ -86,7 +87,15 @@ Saves changes in case you change your mind. Moves file system to `master` and re
 
 It opens a text file which explains what to do. It's the most valuable tool. Instead of `master` you can also take another point in history like `HEAD~2` which would be two commits behind. 
 
+## Revert a mistake in `git`
 
+1. `git reflog`  
+2. `git reset <reflogReference>`  
+(3. `git checkout -- .`)
+
+This reverts your history based on your actions. You maybe messed up a rebase or a merge and now you want to go back. In this case look in `git reflog` where you made that mistake and copy the reference below it (either the hash or the ones in the form of `HEAD~{..}` ). Then do the `git reset` with this reference. Voila! Your history is now correct. To sync files to history do 'git checkout' on all files.
+
+!!BEWARE, not all actions in git are reversible - most notably `git reset --hard`(Do [this](#resetWorkflow) instead). And if you already know you are testing something open a new branch via `git checkout -b <testbranch>`. This way you can just switch to the known good branch. Branching doesn't cost you anything (beside storage space).
 
 
 
