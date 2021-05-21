@@ -91,9 +91,9 @@ It opens a text file which explains what to do. It's the most valuable tool. Ins
 
 1. `git reflog`  
 2. `git reset <reflogReference>`  
-(3. `git checkout -- .`)
+(3. `git restore .`)
 
-This reverts your history based on your actions. You maybe messed up a rebase or a merge and now you want to go back. In this case look in `git reflog` where you made that mistake and copy the reference below it (either the hash or the ones in the form of `HEAD~{..}` ). Then do the `git reset` with this reference. Voila! Your history is now correct. To sync files to history do 'git checkout' on all files.
+This reverts your history based on your actions. You maybe messed up a rebase or a merge and now you want to go back. In this case look in `git reflog` where you made that mistake and copy the reference below it (either the hash or the ones in the form of `HEAD~{..}` ). Then do the `git reset` with this reference. Voila! Your history is now correct. To sync files to history do 'git restore' on all files.
 
 !!BEWARE, not all actions in git are reversible - most notably `git reset --hard`(Do [this](#resetWorkflow) instead). And if you already know you are testing something open a new branch via `git checkout -b <testbranch>`. This way you can just switch to the known good branch. Branching doesn't cost you anything (beside storage space).
 
