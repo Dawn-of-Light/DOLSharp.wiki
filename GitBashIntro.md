@@ -30,7 +30,7 @@ In general you can also use GUI tools for it, however in my opinion they hide to
 	3. set editor:  
 `git config --global core.editor <pathToEditor>`
 
-## Create Your First Feature Branch
+## Creating Feature Branch
 
 1. `cd DOLSharp` to navigate to the git repository folder
 2. `git checkout -b <FeatureBranchName>` creates a branch and checkout this branch. Take a good name for your branch, to organize your changes.
