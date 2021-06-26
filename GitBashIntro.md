@@ -44,6 +44,8 @@ In general you can also use GUI tools for it, however in my opinion they hide to
 `git log [--oneline]`: shows commit history  
 `git diff <commit>`: shows the difference to \<commit\>  
 `git reflog`: show all your actions on the current (local) repo  
+`git show <commit>` shows diff of this commit alone (patch style)  
+`git show <commit>:<filePath>` shows file at the point in history where this commit is  
 
 [[/GitLayers.png|Git Layers]]
 
