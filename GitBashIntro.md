@@ -77,9 +77,9 @@ Again, that's it. For any subsequent change you only have to do `git push`.
 2. Close everything that accesses files in the repo (like Visual Studio)
 3. `git add -A && git commit`
 4. `git checkout master`  
-5. `git clean -Xdf`
+5. `rm -rf build Debug`
 
-Saves changes in case you change your mind. Moves file system to `master` and removes all files which are in .gitignore. `git clean -Xfd` is sometimes necessary when the .Net Framework changes or project structure changes.
+Saves changes in case you change your mind. Moves file system to `master` and removes all files which are in .gitignore. `rm -rf build Debug` removes all build artifacts. If you want to have a prestine repo you need to do `git clean -Xdf`, which also removes all repo specific settings in Visual Studio.
 
 ## Change history (edit commit messages, squash commits, edit commits etc)
 
