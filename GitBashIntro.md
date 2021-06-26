@@ -81,7 +81,7 @@ Again, that's it. For any subsequent change you only have to do `git push`.
 4. `git checkout master`  
 5. `rm -rf build Debug`
 
-Saves changes in case you change your mind. Moves file system to `master` and removes all files which are in .gitignore. `rm -rf build Debug` removes all build artifacts. If you want to have a prestine repo you need to do `git clean -Xdf`, which also removes all repo specific settings in Visual Studio.
+Saves changes in case you change your mind. Moves file system to `master` and removes all files which are in .gitignore. `rm -rf build Debug` removes all build artifacts (this assumes Debug builds). If you want to have a prestine repo you need to do `git clean -Xdf`, which also removes all repo specific settings in Visual Studio.
 
 ## Change history (edit commit messages, squash commits, edit commits etc)
 
