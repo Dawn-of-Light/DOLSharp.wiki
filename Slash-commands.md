@@ -1,4 +1,4 @@
-Various GM/Admin commands:
+Various GM/Admin commands:<br>
 
 Command Player:
 /player name <New Name>
