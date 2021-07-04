@@ -1,6 +1,6 @@
 Various GM/Admin commands:
 <br>
-<br>Command Player:
+<br><b>Command Player:</b>
 <br>/player name <New Name>
 <br>/player lastname <change/reset> <New lastname>
 <br>/player level <New Level>
@@ -25,12 +25,12 @@ Various GM/Admin commands:
 <br>/player articredit <artifact>
 <br>/player allchars <PlayerName>
 <br>
-<br>Command Debug :
+<br><b>Command Debug :</b>
 <br>/debug on <then hit f12 to fly>
 <br>/*j <shows all jump locs>
 <br>/*j <name>
 <br>
-<br>Command Item :
+<br><b>Command Item :</b>
 <br>/item blank - creates a blank item
 <br>/item info <ItemTEmplateName> - get info on a Item Template
 <br>/item create <ItemTemplateName> - [count] - create a new item from a template
@@ -79,7 +79,7 @@ Various GM/Admin commands:
 <br>/item bind <true/false> - does this item bind on equip?
 <br>/item loadartifacts - reload all the artifact entries from the DB. ItemTemplates must be loaded separately and prior to loading artifacts
 <br>
-<br>Command Mob :
+<br><b>Command Mob :</b>
 <br>/mob create : Creates a Regular mob {Usually used for Signs}
 <br>/mob model <ID> : Change the Model of the Mob
 <br>/mob kill : Kills the Mob
@@ -118,27 +118,27 @@ Various GM/Admin commands:
 <br>/mob gender <0=neutral 1= male 2=female>
 <br>/mob path <PathID> associate the mob to specified path
 <br>
-<br>For a Custom script mob it would look like this :
+<br><b>For a Custom script mob it would look like this :</b>
 <br>/mob create DOL.GS.Trainer.warlockTrainer
 <br>/mob create DOL.GS.Blacksmith
 <br>/mob create DOL.GS.Scripts.ProcNPC1
 <br>/mob create DOL.GS.GameBountyMerchant
 <br>
 <br>
-<br>Command Npc:
+<br><b>Command Npc:</b>
 <br>/np/npc say <text> : Makes the NPC say what you wrote
 <br>/npc yell <text> : Makes the NPC yell what you wrote
 <br>/npc emote <emote Id> : Makes the NPC do an emote
 <br>
-<br>Command ban :
+<br><b>Command ban :</b>
 <br>/ban ip <account or playername> <reason> Ban selected IP Address
 <br>/ban account <playerName> <reason> Ban selected account
 <br>/ban both <player.Name> <reason> Ban selected account and its related IP Address
 <br>
-<br>Command Cast :
+<br><b>Command Cast :</b>
 <br>/cast <effect/cast/spell/sound> <id> Cast the Spell/Visual/Effect/Sound associated with the ID
 <br>
-<br>Command Account :
+<br><b>Command Account :</b>
 <br>/account create <AccountName> <password>
 <br>/account changepassword <Accountname> <NewPassword>
 <br>/account delete <AccountName>
@@ -148,10 +148,10 @@ Various GM/Admin commands:
 <br>/account unban <AccountName>
 <br>/account accountname <CharacterName>
 <br>
-<br>Command Mute :
+<br><b>Command Mute :</b>
 <br>/mute <PlayerName> mutes player from broadcast chat
 <br>
-<br>Command Object :
+<br><b>Command Object :</b>
 <br>/object info - to get information about the object
 <br>/object movehere - to move the object to your location
 <br>/object create [ObjectClassName](If Needed) creates a new object/scripted one
@@ -164,7 +164,7 @@ Various GM/Admin commands:
 <br>/object save to save the object
 <br>/object target - to target nearest object
 <br>
-<br>Command : Plvl
+<br><b>Command : Plvl</b>
 <br>/plvl <newPlvl> [PlayerName]
 <br>/plvl single <command> <PlayerName>
 <br>/plvl singleaccount <command> [AccountName]
@@ -175,10 +175,10 @@ Various GM/Admin commands:
 <br>plvl 3 : Is an Admin
 <br>
 <br>
-<br>Command GmRelic :
+<br><b>Command GmRelic :</b>
 <br>/gm relic <magic/strength> <realm>
 <br>
-<br>Command Jump :
+<br><b>Command Jump :</b>
 <br>/jump to <playerName>
 <br>/jump to <#ClientID> - /jump to #10
 <br>/jump to <Name <Realm ID>
@@ -191,7 +191,7 @@ Various GM/Admin commands:
 <br>/jump push - push currect location to the stack
 <br>/jump pop - pop previous location & jump to it
 <br>
-<br>Command Keep :
+<br><b>Command Keep :</b>
 <br>/keep fastcreate <type> <id> <name> To create a Keep with base template
 <br>/keep fastcreate to show all template availble in fast create
 <br>/keep create <keepid> <baselevel> <radius (set 0 for default)> <Name< to create a keep
@@ -239,7 +239,7 @@ Various GM/Admin commands:
 <br>/crafting change <craftingskillID> <amount> to increase or decrease the crafting skill level of your target
 <br>/crafting id - To have the list of all crafting skills with their id
 <br>
-<br>faction command
+<br><b>faction command</b>
 <br>/faction create <name> <base aggro level> to create a faction
 <br>/faction assign - to assign the faction to the target mob
 <br>/faction addfriend <factionid> - to add faction friend to the current faction
@@ -247,7 +247,7 @@ Various GM/Admin commands:
 <br>/faction list - to have a list of all faction
 <br>/faction select <factionid> - to select the faction with this id
 <br>
-<br>gmappeal command
+<br><b>gmappeal command</b>
 <br>/gmappeal view <playername> - views the appeal of a specific player
 <br>/gmappeal list - lists of all appeals from online players only, in a window
 <br>/gmappeal listall - lists of all appeals from online/offline players , in a window
