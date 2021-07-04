@@ -1,18 +1,18 @@
-Various GM/Admin commands:<br>
+Various GM/Admin commands:<br><br>
 
-Command Player:
-/player name <New Name>
-/player lastname <change/reset> <New lastname>
-/player level <New Level>
-/player realm <NewRealm
-/player inventory
-/player <rps/bps/xp/xpa/clxp> <amount>
-/player stat <stat type> <value>
-/player money <copp/silv/gold/plat/mith> <amount>
-/player respec <all/line/realm/dol/champion> <amount=1>
-/player model <reset/change> <modelid>
-/player friend <list/playerName>
-/player <rez/kill> <albs/mids/hibs/self/all>
+Command Player:<br>
+/player name <New Name><br>
+/player lastname <change/reset> <New lastname><br>
+/player level <New Level><br>
+/player realm <NewRealm<br>
+/player inventory<br>
+/player <rps/bps/xp/xpa/clxp> <amount><br>
+/player stat <stat type> <value><br>
+/player money <copp/silv/gold/plat/mith> <amount><br>
+/player respec <all/line/realm/dol/champion> <amount=1><br>
+/player model <reset/change> <modelid><br>
+/player friend <list/playerName><br>
+/player <rez/kill> <albs/mids/hibs/self/all><br>
 /player jump <group/guild/cg/bg> <name>
 /player kick <all>
 /player save <all>
