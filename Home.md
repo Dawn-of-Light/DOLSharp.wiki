@@ -5,6 +5,7 @@
 + [Database](Database)
 + [Server Config](serverconfig.xml)
 + [Game Server Scripts](GameServerScripts)
++ [Slash Commands](Slash-commands)
 
 ## Admin / Game Masters Topics : 
 
