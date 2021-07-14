@@ -77,7 +77,7 @@ Add the below lines in this file :
 
 Complete the password setup as below : 
 
-    sudo mysql -u root -p
+    mysql -u root -p
     use mysql;
     update user set plugin='mysql_native_password' where user='root';
     flush privileges;
@@ -95,7 +95,7 @@ A message should indicate the service is running sucessfully.
 
 Now you can create the "dol" database : 
 
-    sudo mysql -u root -p
+    mysql -u root -p
     create database dol;
     exit;
 
