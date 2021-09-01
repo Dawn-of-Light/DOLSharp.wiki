@@ -1,8 +1,10 @@
 The data storage for the DOL server requires a database : the one which will be created is via MariaDB.
 
+Note : as of today, the preferred version to be used for DOL is MariaDB 10.2.14. Indeed if you intend to use DOLToolBox, the MariaDB versions above this version will not be compatible with this tool. 
+
 ## On Windows 10
 
-The first step is to [download MariaDB Server](https://mariadb.org/download/) and to install the program : 
+The first step is to [download MariaDB 10.2.14 Server](https://downloads.mariadb.org/mariadb/10.2.14/) and to install the program : 
 
 [[/images/mariadb-1.png]]
 
