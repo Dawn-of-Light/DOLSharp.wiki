@@ -40,7 +40,7 @@ Go to the "File" menu and select "Settings" : <br>
 
 ![Portal-2](https://user-images.githubusercontent.com/57635141/131878834-dd43c0bd-780c-4d54-b10a-3bf48fcd83ca.PNG)
 
-Indicate the DAOC folder installation directory and validate : <br>
+Indicate the DAOC installation directory and validate : <br>
 ![Portal-3](https://user-images.githubusercontent.com/57635141/131879023-415324d0-6bf0-4d83-a997-26503aea6205.PNG)
 
 Go to the "Custom Shards" tab and right click with "Add Server" : <br>
