@@ -4,12 +4,16 @@ You will need two components to install the client :
 
 ## On Windows10
 
+### Installation
+
 ![download](https://user-images.githubusercontent.com/57635141/131874482-ee34d883-cd60-445c-b24f-d28d1791ccff.PNG)
 
 Download the Dark Age of Camelot game client on the [official website page](https://www.darkageofcamelot.com/downloads). <br>
 Then, install the game on a dedicated folder on your machine (note: you don't need to create an account). <br><br>
 
 ![download-portal](https://user-images.githubusercontent.com/57635141/131875131-20044ae3-91ed-48bd-bffa-87d82f798c72.PNG)
+
+The DAOC Portal installation requires some manual actions as explained below.<br>
 
 Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/yzoz22lugdjt4dz/DAoC_Portal.zip/file)</b>.<br> There's an [MSI installer file](https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download) available however I recommend to download the zip version to avoid any issue as indicated on this [Los Ojos Rojos article](http://losojos-001-site1.btempurl.com/Guides/Server/win10server). <br>
 
@@ -20,7 +24,18 @@ Go to your Dark Age of Camelot install directory and rename the existing "game.d
 That's it ! We are now ready for the setup.<br>
 <br>
 
-Launch the portal.exe program <br>
+### Setup
+
+We recommand to create a shorcut of the "portal.exe" program on your desktop :<br>
+
+![Portal](https://user-images.githubusercontent.com/57635141/131878462-c890119e-ffa2-4615-ad71-215b9c215cdc.PNG)
+<br>
+
+Then launch the DAOC Portal program : <br>
+![Portal-1](https://user-images.githubusercontent.com/57635141/131878559-1717844b-71ee-4d29-a5aa-aa9553bc736e.PNG)
+
+
+
 
 
 
