@@ -84,7 +84,7 @@ Please note you can create until 10 characters per realm with your account.<br>
 You can use the "connect.exe" command available in the DAOC Portal folder to connect to your server.<br>
 Copy the content of the DAOC portal folder to your Dark Age of Camelot folder.<br>
 
-Then open a DOS connect and type the below command : <br>
+Then open a DOS console and type the below command : <br>
 connect.exe game.dll 192.168.1.25 myaccount mypass <br>
 
 The below information must be indicated : <br>
