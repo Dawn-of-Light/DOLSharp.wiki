@@ -76,6 +76,6 @@ Well done, you can now select your realm and create your first character !
 
 ![Portal-11](https://user-images.githubusercontent.com/57635141/131880203-e636a46f-b58e-4deb-99c2-fab401275b99.PNG)
 
-
+Please note you can create until 10 characters per realm with your account.<br>
 
 ## On Linux 
