@@ -37,6 +37,7 @@ Then launch the DAOC Portal program : <br><br>
 A list of existing Freeshards should be displayed.<br><br>
 
 Go to the "File" menu and select "Settings" : <br>
+
 ![Portal-2](https://user-images.githubusercontent.com/57635141/131878834-dd43c0bd-780c-4d54-b10a-3bf48fcd83ca.PNG)
 
 Indicate the DAOC folder installation directory and validate : <br>
