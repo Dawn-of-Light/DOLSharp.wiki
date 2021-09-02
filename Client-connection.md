@@ -4,6 +4,8 @@ You will need two components to install the client :
 
 ## On Windows10
 
+![download](https://user-images.githubusercontent.com/57635141/131874482-ee34d883-cd60-445c-b24f-d28d1791ccff.PNG)
+
 Download the Dark Age of Camelot game client on the official website : https://www.darkageofcamelot.com/downloads <br>
 Install the game on a dedicated folder on your machine (note: you don't need to create an account)
 
