@@ -2,7 +2,7 @@ You will need two components to install the client :
 - The DAOC official game (freely downloadable) 
 - The DAOC portal program
 
-## On Windows10
+## Connect from Windows10
 
 ### Installation
 
@@ -95,4 +95,4 @@ The below information must be indicated : <br>
 - mypass : the account's password 
 
 
-## On Linux 
+## Connect from Linux 
