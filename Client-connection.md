@@ -26,7 +26,7 @@ That's it ! We are now ready for the setup.<br>
 
 ### Setup
 
-We recommand to create a shorcut of the "portal.exe" program on your desktop :<br>
+We recommend to create a shorcut of the "portal.exe" program on your desktop :<br>
 
 ![Portal](https://user-images.githubusercontent.com/57635141/131878462-c890119e-ffa2-4615-ad71-215b9c215cdc.PNG)
 <br>
