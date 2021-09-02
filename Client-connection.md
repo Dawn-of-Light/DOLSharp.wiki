@@ -85,7 +85,8 @@ You can use the "connect.exe" command available in the DAOC Portal folder to con
 Copy the content of the DAOC portal folder to your Dark Age of Camelot folder.<br>
 
 Then open a DOS console and type the below command : <br>
-connect.exe game.dll 192.168.1.25 myaccount mypass <br>
+
+`connect.exe game.dll 192.168.1.25 myaccount mypass <br>`
 
 The below information must be indicated : <br>
 - game.dll : the name of the game.dll to use
