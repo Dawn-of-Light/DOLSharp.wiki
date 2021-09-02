@@ -31,8 +31,52 @@ We recommand to create a shorcut of the "portal.exe" program on your desktop :<b
 ![Portal](https://user-images.githubusercontent.com/57635141/131878462-c890119e-ffa2-4615-ad71-215b9c215cdc.PNG)
 <br>
 
-Then launch the DAOC Portal program : <br>
+Then launch the DAOC Portal program : <br><br>
 ![Portal-1](https://user-images.githubusercontent.com/57635141/131878559-1717844b-71ee-4d29-a5aa-aa9553bc736e.PNG)
+
+A list of existing Freeshards should be displayed.<br><br>
+
+Go to the "File" menu and select "Settings" : <br>
+![Portal-2](https://user-images.githubusercontent.com/57635141/131878834-dd43c0bd-780c-4d54-b10a-3bf48fcd83ca.PNG)
+
+Indicate the DAOC folder installation directory and validate : <br>
+![Portal-3](https://user-images.githubusercontent.com/57635141/131879023-415324d0-6bf0-4d83-a997-26503aea6205.PNG)
+
+Go to the "Custom Shards" tab and right click with "Add Server" : <br>
+![Portal-4](https://user-images.githubusercontent.com/57635141/131878958-b8d1fffe-0873-47aa-a5ce-bdf572cddaa7.PNG)
+
+Fill the Server name, description, IP and port (defaulted to 10300) : 
+
+![Portal-5](https://user-images.githubusercontent.com/57635141/131879280-5fc4b0c8-a17a-4164-b8fc-261b6560f5ba.PNG)
+
+Verify your server is recognized with right click "Ping" : 
+
+![Portal-6](https://user-images.githubusercontent.com/57635141/131879445-31a04cbf-e4b9-451e-8931-6ef45d6556fc.PNG)
+
+If everything is fine, a green dot should be displayed before the server name !<br>
+
+Now click on the server name and indicate your new account name and the corresponding password : 
+
+![Portal-7](https://user-images.githubusercontent.com/57635141/131879672-ee8d3385-4eff-48be-918a-560d30b4c501.PNG)
+
+By default, the account will be automatically created the first time you logged in.<br>
+
+Click on "Play!".<br>
+
+If everything is OK, you should see the corresponding client version displayed at the top of the screen (1.125) without any error message : 
+
+![Portal-9](https://user-images.githubusercontent.com/57635141/131879997-dc75ab10-efba-483f-beb5-591997b7ed45.PNG)
+
+And the realm screen should appear : <br>
+
+![Portal-10](https://user-images.githubusercontent.com/57635141/131880108-7e4f3625-c1c5-464d-96df-d1f9f4e3bba1.PNG)
+
+You can now select your realm and create your first character : 
+
+![Portal-11](https://user-images.githubusercontent.com/57635141/131880203-e636a46f-b58e-4deb-99c2-fab401275b99.PNG)
+
+
+
 
 
 
