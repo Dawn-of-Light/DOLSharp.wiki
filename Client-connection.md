@@ -12,5 +12,14 @@ There's an MSI installer file available at https://sourceforge.net/projects/dols
 However I recommend to download the zip version as indicated on the Los Ojos Rojos article (http://losojos-001-site1.btempurl.com/Guides/Server/win10server).
 The link is : https://www.mediafire.com/file/yzoz22lugdjt4dz/DAoC_Portal.zip/file
 
+Patch the game.dll : 
+The current DAOC game client is using version 1.127 of the game.dll. For DOL server, you will need to downgrade to version 1.125.
+This version is available for download at : https://www.mediafire.com/file/q3f8cbq1ir3zmzr/game-dll.zip/file
+
+Go to your Dark Age of Camelot install directory and rename game.dll to game-1127.dll. Now copy game-1125.dll to game.dll of this folder.
+
+Launch the portal.exe program 
+
+
 
 ## On Linux 
