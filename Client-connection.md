@@ -1,6 +1,6 @@
 You will need two components to install the client : 
 - The DAOC official game (freely downloadable) 
-- And the DAOC portal program
+- The DAOC portal program
 
 ## On Windows10
 
