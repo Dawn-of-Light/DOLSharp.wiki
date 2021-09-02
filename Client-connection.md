@@ -15,7 +15,7 @@ Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/
 
 As of today, the official game client is using the version 1.127 of the game.dll. This version is not fully compatible with the latest DOL Server, that's why you will need to downgrade this file : download the [corresponding zip archive](https://www.mediafire.com/file/q3f8cbq1ir3zmzr/game-dll.zip/file) which is containing some older versions of the game.dll (1.109, 1.124, 1.125) and extract it in a specific folder.<br>
 
-Go to your Dark Age of Camelot install directory and rename the existing "game.dll" to "game-1127.dll". Then copy the "game-1125.dll" from the previous archive to the "game.dll" on the Dark Age of Camelot folder.<br><br>
+Go to your Dark Age of Camelot install directory and rename the existing "game.dll" to "game-1127.dll". Then copy the "game-1125.dll" from the previous archive to the "game.dll" of your Dark Age of Camelot folder.<br><br>
 
 That's it ! We are now ready for the setup.<br>
 <br>
