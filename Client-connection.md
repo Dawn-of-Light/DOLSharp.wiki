@@ -4,21 +4,23 @@ You will need two components to install the client :
 
 ## On Windows10
 
-Download the Dark Age of Camelot game client on the official website : https://www.darkageofcamelot.com/downloads
+Download the Dark Age of Camelot game client on the official website : https://www.darkageofcamelot.com/downloads <br>
 Install the game on a dedicated folder on your machine (note: you don't need to create an account)
 
-Now Download the DAOC Portal client.
-There's an MSI installer file available at https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download
-However I recommend to download the zip version as indicated on the Los Ojos Rojos article (http://losojos-001-site1.btempurl.com/Guides/Server/win10server).
-The link is : https://www.mediafire.com/file/yzoz22lugdjt4dz/DAoC_Portal.zip/file
+Now Download the DAOC Portal client.<br>
+There's an MSI installer file available at https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download <br>
+However I recommend to download the zip version as indicated on the Los Ojos Rojos article (http://losojos-001-site1.btempurl.com/Guides/Server/win10server). <br>
+The link is : https://www.mediafire.com/file/yzoz22lugdjt4dz/DAoC_Portal.zip/file <br>
 
-Patch the game.dll : 
-The current DAOC game client is using version 1.127 of the game.dll. For DOL server, you will need to downgrade to version 1.125.
-This version is available for download at : https://www.mediafire.com/file/q3f8cbq1ir3zmzr/game-dll.zip/file
+Patch the game.dll : <br>
+The current DAOC game client is using version 1.127 of the game.dll. For DOL server, you will need to downgrade to version 1.125. <br>
+This version is available for download at : https://www.mediafire.com/file/q3f8cbq1ir3zmzr/game-dll.zip/file <br>
+<br>
 
-Go to your Dark Age of Camelot install directory and rename game.dll to game-1127.dll. Now copy game-1125.dll to game.dll of this folder.
+Go to your Dark Age of Camelot install directory and rename game.dll to game-1127.dll. Now copy game-1125.dll to game.dll of this folder. <br>
+<br>
 
-Launch the portal.exe program 
+Launch the portal.exe program <br>
 
 
 
