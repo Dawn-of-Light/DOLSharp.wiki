@@ -72,15 +72,9 @@ And the realm screen should appear : <br>
 
 ![Portal-10](https://user-images.githubusercontent.com/57635141/131880108-7e4f3625-c1c5-464d-96df-d1f9f4e3bba1.PNG)
 
-You can now select your realm and create your first character : 
+Well done, you can now select your realm and create your first character !
 
 ![Portal-11](https://user-images.githubusercontent.com/57635141/131880203-e636a46f-b58e-4deb-99c2-fab401275b99.PNG)
-
-
-
-
-
-
 
 
 
