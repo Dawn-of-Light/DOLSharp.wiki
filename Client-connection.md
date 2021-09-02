@@ -7,7 +7,7 @@ You will need two components to install the client :
 ![download](https://user-images.githubusercontent.com/57635141/131874482-ee34d883-cd60-445c-b24f-d28d1791ccff.PNG)
 
 Download the Dark Age of Camelot game client on the [official website page](https://www.darkageofcamelot.com/downloads). <br>
-Install the game on a dedicated folder on your machine (note: you don't need to create an account)
+Then, install the game on a dedicated folder on your machine (note: you don't need to create an account). <br><br>
 
 Now Download the DAOC Portal client.<br>
 There's an MSI installer file available at https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download <br>
