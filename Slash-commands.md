@@ -221,6 +221,8 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>The Command /heal :
 <br>/heal : Heals the Player or Mob to Full
 <br>
+<br>/shutdown <mins> - Shutdown the server in <mins> minutes
+<br>
 <br>/cmd is a big help
 <br>
 <br>Additions from baradien 
