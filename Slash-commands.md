@@ -1,6 +1,9 @@
 ## Player commands
 
 The official commands from DAOC are available : [DAOC slash commands](https://darkageofcamelot.com/content/slash-commands)
+<br>
+Additional commands:<br>
+/email <account email> - link an email to your player's account
 <br><br>
 
 ## Various GameMaster/Admin commands
