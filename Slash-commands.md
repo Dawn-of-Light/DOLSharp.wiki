@@ -2,7 +2,7 @@
 
 The official commands from DAOC are available : [DAOC slash commands](https://darkageofcamelot.com/content/slash-commands)
 <br><br>
-Additional commands:<br>
+<b>Additional commands:</b><br>
 /email <account email> - link an email to your player's account
 <br><br>
 
