@@ -1,7 +1,7 @@
 ## Player commands
 
 The official commands from DAOC are available : [DAOC slash commands](https://darkageofcamelot.com/content/slash-commands)
-<br>
+<br><br>
 
 ## Various GameMaster/Admin commands
 <br>
