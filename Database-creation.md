@@ -85,6 +85,8 @@ Complete the password setup as below :
     flush privileges;
     exit;
 
+Where 'bypass' is the root password
+
 Restart the database server : 
 
     sudo systemctl restart mariadb
