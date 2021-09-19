@@ -87,3 +87,36 @@ Below is for informative purpose the "serverconfig.xml" file generated in the "c
 
 ## On MacOS
 
+Edit the "serverconfig.xml" file in the "config" directory as below : 
+
+    <?xml version="1.0" standalone="yes"?>
+    <root>
+      <Server>
+        <Port>10300</Port>
+        <IP>192.168.1.42</IP>
+        <RegionIP>0.0.0.0</RegionIP>
+        <RegionPort>10400</RegionPort>
+        <UdpIP>0.0.0.0</UdpIP>
+        <UdpPort>10400</UdpPort>
+        <EnableUPnP>True</EnableUPnP>
+        <DetectRegionIP>True</DetectRegionIP>
+        <ServerName>Dawn Of Light</ServerName>
+        <ServerNameShort>DOLSERVER</ServerNameShort>
+        <LogConfigFile>./config/logconfig.xml</LogConfigFile>
+        <ScriptCompilationTarget>./lib/GameServerScripts.dll</ScriptCompilationTarget>
+        <ScriptAssemblies>System.dll,System.Xml.dll</ScriptAssemblies>
+        <EnableCompilation>True</EnableCompilation>
+        <AutoAccountCreation>True</AutoAccountCreation>
+        <GameType>Normal</GameType>
+        <CheatLoggerName>cheats</CheatLoggerName>
+        <GMActionLoggerName>gmactions</GMActionLoggerName>
+        <InvalidNamesFile>./config/invalidnames.txt</InvalidNamesFile>
+        <DBType>MYSQL</DBType>
+        <DBConnectionString>server=localhost;port=3306;database=dol;user id=root;password=mypass;treattinyasboolean=False;SslMode=none</DBConnectionString>
+        <DBAutosave>True</DBAutosave>
+        <DBAutosaveInterval>10</DBAutosaveInterval>
+        <CpuUse>4</CpuUse>
+        <ZoneConfigFile />
+        <RegionConfigFile />
+      </Server>
+    </root>
