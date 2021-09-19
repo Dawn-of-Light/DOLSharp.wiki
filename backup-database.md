@@ -7,7 +7,7 @@ It's important to backup on a regular basis your MariaDB database.
 You can use the "mysqldump" command and put it in a shell script named "backup_dol_db.sh" : 
 
 `#!/usr/bin/env bash`<br>
-`mysqldump --user=root --password=mypass --lock-tables --databases dol >/data/backup/dol_``date '+%u'``.sql`<br>
+`mysqldump --user=root --password=mypass --lock-tables --databases dol >/data/backup/dol_` ` `date '+%u'``.sql`<br>
 
 `` ` ``
 
