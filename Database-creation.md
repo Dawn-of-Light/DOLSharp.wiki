@@ -81,7 +81,7 @@ Complete the password setup as below :
 
     mysql -u root -p
     use mysql;
-    update user set plugin='mysql_native_password' where user='root';
+    alter user 'root'@'localhost' identified via mysql_native_password using password('mypass');
     flush privileges;
     exit;
 
@@ -104,3 +104,29 @@ Now you can create the "dol" database :
 That's all !
 
 ## On MacOS 
+
+Download and install MariaDB via homebrew : 
+
+brew install mariadb
+
+Auto start the service : 
+
+brew services start mariadb
+
+Edit the file "/usr/local/etc/my.cnf" and add the below lines : 
+
+    [mysqldump]
+    max_allowed_packet = 200M
+    
+    [mysql]
+    default-character-set=utf8
+    
+    [client]
+    default-character-set=utf8
+    
+    [mysqld]
+    lower_case_table_names=1
+    collation-server = utf8_unicode_ci
+    init-connect='SET NAMES utf8'
+    character-set-server = utf8
+    max_allowed_packet = 200M
