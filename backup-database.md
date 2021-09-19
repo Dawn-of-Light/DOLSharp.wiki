@@ -34,7 +34,7 @@ Where the syntax is : <br>
 |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ... <br>
 |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat <br>
 |  |  |  |  | <br>
-*  *  *  *  *  user command to be executed <br>
+`*  *  *  *  *  user command to be executed `
 
 In the above example "backup_dol_db.sh" will be called every day at 1:00 AM in order to perform the dump.
 
