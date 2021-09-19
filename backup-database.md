@@ -9,7 +9,7 @@ You can use the "mysqldump" command and put it in a shell script named "backup_d
 `#!/usr/bin/env bash`<br>
 `mysqldump --user=root --password=mypass --lock-tables --databases dol >/data/backup/dol_` date '+%u'` .sql`<br>
 <br>
-`CTRL+dol_` date '+%u'` .sql`<br>
+`CTRL+dol` date '+%u'` .sql`<br>
 
 The above script will save the entire DB in a SQL file suffixed by the day number (1=monday to 7=sunday), so that you can have archive files on a 7 days basis.
 
