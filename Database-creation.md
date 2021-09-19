@@ -102,3 +102,5 @@ Now you can create the "dol" database :
     exit;
 
 That's all !
+
+## On MacOS 
