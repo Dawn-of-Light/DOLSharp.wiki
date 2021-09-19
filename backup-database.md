@@ -27,7 +27,7 @@ Edit the file and add the below line at the end of the file :
 
 `0 1 * * * /home/myuser/dol_tools/backup_dol_db.sh`
 
-Where the syntax is : 
+Where the syntax is : <br>
 `.---------------- minute (0 - 59) `<br>
 `|  .------------- hour (0 - 23) `<br>
 `|  |  .---------- day of month (1 - 31) `<br>
