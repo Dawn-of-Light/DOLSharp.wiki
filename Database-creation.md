@@ -111,10 +111,6 @@ Download and install MariaDB via homebrew :
 
     brew install mariadb
 
-Auto start the service : 
-
-    brew services start mariadb
-
 Edit the file "/usr/local/etc/my.cnf" and add the below lines : 
 
     [mysqldump]
@@ -132,3 +128,29 @@ Edit the file "/usr/local/etc/my.cnf" and add the below lines :
     init-connect='SET NAMES utf8'
     character-set-server = utf8
     max_allowed_packet = 200M
+
+Auto start the service : 
+
+    brew services start mariadb
+
+Complete the password setup as below : 
+
+    mysql -u root -p
+    use mysql;
+    alter user 'root'@'localhost' identified via mysql_native_password using password('mypass');
+    flush privileges;
+    exit;
+
+Where 'bypass' is the root password
+
+Restart the database server : 
+
+    brew services restart mariadb 
+
+Now you can create the "dol" database : 
+
+    mysql -u root -p
+    create database dol;
+    exit;
+
+That's all !
