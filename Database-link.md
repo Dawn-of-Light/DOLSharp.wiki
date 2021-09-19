@@ -83,4 +83,7 @@ Below is for informative purpose the "serverconfig.xml" file generated in the "c
         <RegionConfigFile />
       </Server>
     </root>
-    
+
+
+## On MacOS
+
