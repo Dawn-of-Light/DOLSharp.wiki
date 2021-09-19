@@ -65,3 +65,5 @@ Populate the "dol" database with this file :
 After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server :)
 
 
+## On MacOS 
+
