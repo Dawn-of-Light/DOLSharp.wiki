@@ -42,4 +42,5 @@ In the above example "backup_dol_db.sh" will be called every day at 1:00 AM in o
 
 To finalize the crontab, save the edited file :) 
 
+## On MacOS
 
