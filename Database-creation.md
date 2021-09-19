@@ -109,11 +109,11 @@ That's all !
 
 Download and install MariaDB via homebrew : 
 
-brew install mariadb
+    brew install mariadb
 
 Auto start the service : 
 
-brew services start mariadb
+    brew services start mariadb
 
 Edit the file "/usr/local/etc/my.cnf" and add the below lines : 
 
