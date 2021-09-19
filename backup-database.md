@@ -19,7 +19,7 @@ Here the DB archive corresponding to monday is used to restore the database
 
 In order to automatisme the launch of the script, you will need to use "crontab" command.
 
-Edit the crontab tasks with the below command 👍 
+Edit the crontab tasks with the below command : 
 
 `sudo crontab -e`
 
@@ -27,7 +27,7 @@ Edit the file and add the below line at the end of the file :
 
 `0 1 * * * /home/myuser/dol_tools/backup_dol_db.sh`
 
-Where the syntax is : 
+Where the syntax is : <br>
 .---------------- minute (0 - 59) <br>
 |  .------------- hour (0 - 23) <br>
 |  |  .---------- day of month (1 - 31) <br>
