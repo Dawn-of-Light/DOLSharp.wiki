@@ -96,3 +96,6 @@ The below information must be indicated : <br>
 
 
 ## Connect from Linux 
+
+## Connect from MacOS 
+
