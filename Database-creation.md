@@ -133,7 +133,7 @@ Edit the file "/usr/local/etc/my.cnf" and add the below lines :
 
 Auto start the service : 
 
-    brew services start mariadb
+    brew services start mariadb@10.2
 
 Complete the password setup as below : 
 
@@ -147,7 +147,7 @@ Where 'bypass' is the root password
 
 Restart the database server : 
 
-    brew services restart mariadb 
+    brew services restart mariadb@10.2 
 
 Now you can create the "dol" database : 
 
