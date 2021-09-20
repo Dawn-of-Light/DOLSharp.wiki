@@ -120,3 +120,5 @@ Edit the "serverconfig.xml" file in the "config" directory as below :
         <RegionConfigFile />
       </Server>
     </root>
+
+Replace « IP » by your server’s local IP and « password » by your MariaDB root’s password.
