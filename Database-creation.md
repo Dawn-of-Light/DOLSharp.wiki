@@ -141,11 +141,12 @@ Complete the password setup as below :
 
     mysql -u root -p
     use mysql;
-    alter user 'root'@'localhost' identified via mysql_native_password using password('mypass');
+    alter user 'root'@'localhost' identified via mysql_native_password;
+    alter user 'root'@'localhost' identified by 'mypass';
     flush privileges;
     exit;
 
-Where 'bypass' is the root password
+Where 'mypass' is your root password
 
 Restart the database server : 
 
