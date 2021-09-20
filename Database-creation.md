@@ -109,7 +109,9 @@ That's all !
 
 Download and install MariaDB via homebrew : 
 
-    brew install mariadb
+    brew install mariadb@10.2
+    echo 'export PATH="/usr/local/opt/mariadb@10.2/bin:$PATH"' >> ~/.bash_profile
+    . ~/.bash_profile
 
 Edit the file "/usr/local/etc/my.cnf" and add the below lines : 
 
