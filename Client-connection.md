@@ -97,5 +97,8 @@ The below information must be indicated : <br>
 
 ## Connect from Linux 
 
+You can use PlayOnLinux for that purpose
+
 ## Connect from MacOS 
 
+You can use PlayOnMac for that purpose
