@@ -38,6 +38,7 @@
 + [Game Server Scripts](GameServerScripts)
 + [ZonePoints Guide](Guide-for-ZonePoint)
 + [Attributes Handlers](Attributes)
++ [Debugging](Debugging-Server)
 
 ## Tools & ressources : 
 
