@@ -45,4 +45,4 @@
 + [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts)
 + [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html)
 + [DOL ToolBox](https://github.com/Mannik/DOLToolbox)
-+ [Excidio Charplaner] (http://www.excidio.net/charplaner/)
++ [Excidio Charplaner](http://www.excidio.net/charplaner/)
