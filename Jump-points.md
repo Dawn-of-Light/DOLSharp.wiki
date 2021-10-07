@@ -2,10 +2,7 @@ They are ordered by: Zone Name, Loc Name, X, Y, Z, RegionID
 <br>
 <br><b>Albion</b> 
 <br>Battlegrounds 
-<br>Abermenai - BG0 Albion - 38113 - 53507 - 4160 - 253 
-<br>Caledonia - BG3 Albion - 38113 - 53507 - 4160 - 250 
-<br>Murdaigean - BG2 Albion - 38113 - 53507 - 4160 - 251 
-<br>Thidranki - BG1 Albion - 38113 - 53507 - 4160 - 252 
+<br>Caledonia - BG3 Albion - 38113 - 53507 - 4160 - 166 
 <br>Classic 
 <br>Avalon Marsh - Marsh Keep - 470978 - 630590 - 1712 - 1 
 <br>Black Mtns. North - Linn Barfog - 484380 - 396874 - 2200 - 1 
