@@ -27,6 +27,7 @@
 
 ## Server customization 
 
++ [Dataquest Creation](Dataquest-creation)
 + [Slash Commands](Slash-commands)
 + [Teleporters](Add-Teleporter)
 + [Discovering Mob/NPCTemplate tables](Mob-NPCTemplate)
