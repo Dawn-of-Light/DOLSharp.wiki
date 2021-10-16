@@ -12,14 +12,53 @@ Below is the explanation of the various part of the quest :
 
 Each Quest should have a complete set of startup parameters:
 
-Name, StartType, StartName, StartRegionID, AcceptText and Description.  These determine who offers the quest and what text is displayed to the player considering accepting the quest.  
+- Name : name of the quest
+- StartType : type of quest 
+- StartName : who offers the quest 
+- StartRegionID : region of who offers the quest 
+- AcceptText : what text is displayed to the player considering accepting the quest
+- Description : description of the quest 
 
 Once a quest is started each step behaves in a set order : 
 Source -> Target -> Advance to Next Step 
 
-Step 1 is considered the first step, and for each step Source is considered who started the Step and Target is considered who ends the Step. 
+Step 1 is considered the first step, and for each step : 
+- Source is considered who started the Step
+- Target is considered who ends the Step
+
 For each Step the following columns must have serialized values, separated by | for each Step, including Step 1.  
 If the last value for any step is empty then the string should end with a double pipe ||
+
+	 
+- SourceName : who start the step
+- SourceText : what is said to the player when beginning a step.  If a target starting the next step has no text then an empty string can be provided using || with nothing between the pipes.
+- StepType : the type of step
+- StepText : the text for the step that appears in the players quest journal
+- StepItemTemplates : any items that need to be given to the player for a step.  Every step can give an item to a player. All steps give an item at the completion of the step except Delivery and DeliveryFinish.  If StepItemTemplates are defined for a Delivery step then the item is given at the beginning of the step and accepted by a target to end the step. For Kill and Search steps, StepItemTemplates can include a drop chance behind the template name.  Ex: |some_template_name;50|  
+If the item does not drop then the step is not advanced.
+If no items are given to a player at any of the steps then this can be null, otherwise it must have values for each step. 
+Empty values || are ok. 
+	 
+- AdvanceText : the text needed, if any, to advance this step.  If no step requires advance text then this can be null, otherwise text must be provided for every step.  Empty values || are ok.
+- TargetName : must be in the format Name;RegionID|Name;RegionID.... RegionID can be 0 to indicate any Target of the correct Name can advance the quest
+- TargetText : text shown to player when current step ends.
+- CollectItemTemplate : item that needs to be collected to end the current step.  If no items are ever collected this can be kept null, otherwise it needs an entry for each step.  Empty values || are ok.
+- MaxCount : quest can be taken a maximum de MaxCount times (0 for no limit). Must be provided
+- MinLevel, MaxLevel : single values to determine who can do quest (from MinLevel to MaxLevel).  All must be provided.  
+
+- RewardMoney : serialized list of money rewarded for each step.  All steps must have a value, 0 is ok.
+- RewardXP : serialized list of XP rewarded each step.  All steps must have a value, 0 is ok.
+- RewardCLXP : serialized list of CLXP rewarded each step.  All steps must have a value, 0 is ok.
+- RewardRP : serialized list of RP rewarded each step.  All steps must have a value, 0 is ok.
+- RewardBP : serialized list of XP rewarded each step.  All steps must have a value, 0 is ok.
+- OptionalRewardItemTemplates : a serialized list of optional rewards to be presented to the player at the end of a Reward quest. The first value must be a number from 0 to 8 followed by the item list.  ex: 2id_nb|id_nb  For quests without optional rewards this field can be null.
+- FinalRewardItemTemplates : a serialized list of rewards to be given to the player at the end of a quest.  For quests without rewards this field can be null.
+
+- FinishText : the text to show the player once the quest has completed.
+- QuestDependency : if this quest is dependent on other quests being done first then the name(s) of those quests should be here. This can be null if no dependencies.
+	 
+- AllowedClasses : player classes that can get this quest
+- ClassType : any class of type IDataQuestStep which is called on each quest step and when the quest is finished.  You can optionally include additional data to be used by the custom step.  Example:  DOL.Storm.MyCustomStep|some_additonal_data
 
 
 ![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
