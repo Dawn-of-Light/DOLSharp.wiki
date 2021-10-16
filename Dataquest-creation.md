@@ -10,8 +10,6 @@ Below are the details for the quest named "[Journey] Welcome to Albion" from the
 
 ![SQL-legends](https://user-images.githubusercontent.com/57635141/137598916-39b13f9b-f9d6-45ec-8b6a-20365c3dfdde.png)
 
-Below is the explanation of the various part of the quest : 
-
 Each Quest should have a complete set of startup parameters:
 
 - Name : name of the quest
