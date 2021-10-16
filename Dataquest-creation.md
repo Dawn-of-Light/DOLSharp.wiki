@@ -22,6 +22,27 @@ For each Step the following columns must have serialized values, separated by | 
 If the last value for any step is empty then the string should end with a double pipe ||
 
 
+![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
+
+![quest-2](https://user-images.githubusercontent.com/57635141/137598477-f62d058a-c3d7-4ab1-892a-710c122b9eab.png)
+
+![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
+
+![quest-4](https://user-images.githubusercontent.com/57635141/137598488-b3ba48d1-d449-487e-be5a-710619ea0fa8.png)
+
+![quest-5](https://user-images.githubusercontent.com/57635141/137598492-fe2b3a80-f5d5-4a83-a334-2ffd2fe8ebdc.png)
+
+![quest-6](https://user-images.githubusercontent.com/57635141/137598500-9284f04e-2a05-4d17-a9d1-f88ad81220ac.png)
+
+<img width="207" alt="quest-7" src="https://user-images.githubusercontent.com/57635141/137598527-39ec51d9-31fc-42bf-acce-36f0bfcfffd8.png">
+
+![quest-8](https://user-images.githubusercontent.com/57635141/137598515-14a65d73-1f75-4b27-aac3-9db460dfc83e.png)
+
+![quest-9](https://user-images.githubusercontent.com/57635141/137598538-03ae0421-c020-4b22-91f4-49f5f71e3526.png)
+
+![quest-10](https://user-images.githubusercontent.com/57635141/137598541-6a667a65-5456-4194-8f99-73425b60f7be.png)
+
+
 
 `INSERT INTO dataquest `
 `(ID, Name, StartType, StartName, StartRegionID, `
