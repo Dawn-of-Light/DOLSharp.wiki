@@ -8,7 +8,8 @@ Via a SQL client, you can insert the quest data.
 
 Below are the details for the quest named "[Journey] Welcome to Albion" from the Albion tutorial zone : 
 
-![SQL-legends](https://user-images.githubusercontent.com/57635141/137598916-39b13f9b-f9d6-45ec-8b6a-20365c3dfdde.png)
+![SQL-legends](https://user-images.githubusercontent.com/57635141/137599160-01a7d839-ca39-45e4-87f6-8cc72ae463b2.png)
+
 
 Each Quest should have a complete set of startup parameters:
 
