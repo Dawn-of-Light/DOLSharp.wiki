@@ -60,6 +60,18 @@ If the last value for any step is empty then the string should end with a double
 - SourceName : who start the step
 - SourceText : what is said to the player when beginning a step.  If a target starting the next step has no text then an empty string can be provided using || with nothing between the pipes.
 - StepType : the type of step
+  - Kill (0) : Kill the target to advance the quest.  Can set chance to drop on StepItemTemplate.
+  - KillFinish (1) : Killing the target finishes the quest and gives the reward.  Can set chance to drop on StepItemTemplate.
+  - Deliver (2) : Deliver an item to the target to advance the quest
+  - DeliverFinish (3) : Deliver an item to the target to finish the quest
+  - Interact (4) : Interact with the target to advance the step
+  - InteractFinish (5) : Interact with the target to finish the quest.  This is required to end a RewardQuest
+  - Whisper (6) : Whisper to the target to advance the quest
+  - WhisperFinish (7) : Whisper to the target to finish the quest
+  - Search (8) : Search in a specified location. Can set chance to drop on StepItemTemplate.
+  - SearchFinish (9) : Search in a specified location to finish the quest. Can set chance to drop on StepItemTemplate.
+  - Collect (10) : Player must give the target an item to advance the step
+  - CollectFinish (11) : Player must give the target an item to finish the quest
 - StepText : the text for the step that appears in the players quest journal
 
 Step 1 / SourceText (in blue) : 
