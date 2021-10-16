@@ -88,8 +88,8 @@ Empty values || are ok.
 - TargetName : must be in the format Name;RegionID|Name;RegionID.... RegionID can be 0 to indicate any Target of the correct Name can advance the quest
 - TargetText : text shown to player when current step ends.
 - CollectItemTemplate : item that needs to be collected to end the current step.  If no items are ever collected this can be kept null, otherwise it needs an entry for each step.  Empty values || are ok.
-- MaxCount : quest can be taken a maximum de MaxCount times (0 for no limit). Must be provided
-- MinLevel, MaxLevel : single values to determine who can do quest (from MinLevel to MaxLevel).  All must be provided.  
+- MaxCount : quest can be taken a maximum of MaxCount times (0 for no limit). Must be provided
+- MinLevel, MaxLevel : single values to determine the level of characters who can do the quest (from MinLevel to MaxLevel).  All must be provided.  
 
 - FinishText : the text to show the player once the quest has completed.
 
