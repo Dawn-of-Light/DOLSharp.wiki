@@ -6,17 +6,17 @@ A sample quest named "[Journey] Welcome to Albion" is now available from the db-
 
 Via a SQL client, you can insert the quest data : 
 
-``INSERT INTO `dataquest` `
-`(`ID`, `Name`, `StartType`, `StartName`, `StartRegionID`, `
-``AcceptText`, `Description`, `
-``SourceName`, `SourceText`, `
-``StepType`, `StepText`, `
-``StepItemTemplates`, `AdvanceText`, `TargetName`, `TargetText`, `
-``CollectItemTemplate`, `MaxCount`, `
-``MinLevel`, `MaxLevel`, `RewardMoney`, `RewardXP`, `
-``RewardCLXP`, `RewardRP`, `RewardBP`, `
-``OptionalRewardItemTemplates`, `FinalRewardItemTemplates`, `
-``FinishText`, `QuestDependency`, `AllowedClasses`, `ClassType`, `LastTimeRowUpdated`)`
+`INSERT INTO dataquest `
+`(ID, Name, StartType, StartName, StartRegionID, `
+`AcceptText, Description, `
+`SourceName, SourceText, `
+`StepType, StepText, `
+`StepItemTemplates, AdvanceText, TargetName, TargetText, `
+`CollectItemTemplate, MaxCount, `
+`MinLevel, MaxLevel, RewardMoney, RewardXP, `
+`RewardCLXP, RewardRP, RewardBP, `
+`OptionalRewardItemTemplates, FinalRewardItemTemplates, `
+`FinishText, QuestDependency, AllowedClasses, ClassType, LastTimeRowUpdated)`
 `VALUES`
 	`(40, '[Journey] Welcome to Albion', 200, 'Sir Remson', 27, `
 	`'', 'Speak with Sir Remson again to learn about the various quest icons you will encounter in your aventures.', `
@@ -27,6 +27,7 @@ Via a SQL client, you can insert the quest data :
 	`1, 10, '0', '30', `
 	`NULL, NULL, NULL, `
 	`NULL, NULL, `
-	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');``
+	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');`
+
 
 # 
