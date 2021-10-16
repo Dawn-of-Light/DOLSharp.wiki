@@ -43,6 +43,8 @@ Description of the quest (in white) :
 ![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
 
 
+# Steps parameters
+
 Once a quest is started each step behaves in a set order : 
 Source -> Target -> Advance to Next Step 
 
@@ -53,11 +55,28 @@ Step 1 is considered the first step, and for each step :
 For each Step the following columns must have serialized values, separated by | for each Step, including Step 1.  
 If the last value for any step is empty then the string should end with a double pipe ||
 
-	 
 - SourceName : who start the step
 - SourceText : what is said to the player when beginning a step.  If a target starting the next step has no text then an empty string can be provided using || with nothing between the pipes.
 - StepType : the type of step
 - StepText : the text for the step that appears in the players quest journal
+
+Step 1 / SourceText (in blue) : 
+ 
+![quest-2](https://user-images.githubusercontent.com/57635141/137598477-f62d058a-c3d7-4ab1-892a-710c122b9eab.png)
+
+Step 1 / StepText (in dark green) : 
+
+![quest-4](https://user-images.githubusercontent.com/57635141/137598488-b3ba48d1-d449-487e-be5a-710619ea0fa8.png)
+
+Step 2 / SourceText (in magenta) : 
+
+![quest-5](https://user-images.githubusercontent.com/57635141/137598492-fe2b3a80-f5d5-4a83-a334-2ffd2fe8ebdc.png)
+
+Step 2 / StepText (in green) : 
+
+![quest-6](https://user-images.githubusercontent.com/57635141/137598500-9284f04e-2a05-4d17-a9d1-f88ad81220ac.png)
+
+
 - StepItemTemplates : any items that need to be given to the player for a step.  Every step can give an item to a player. All steps give an item at the completion of the step except Delivery and DeliveryFinish.  If StepItemTemplates are defined for a Delivery step then the item is given at the beginning of the step and accepted by a target to end the step. For Kill and Search steps, StepItemTemplates can include a drop chance behind the template name.  Ex: |some_template_name;50|  
 If the item does not drop then the step is not advanced.
 If no items are given to a player at any of the steps then this can be null, otherwise it must have values for each step. 
@@ -70,36 +89,42 @@ Empty values || are ok.
 - MaxCount : quest can be taken a maximum de MaxCount times (0 for no limit). Must be provided
 - MinLevel, MaxLevel : single values to determine who can do quest (from MinLevel to MaxLevel).  All must be provided.  
 
+- FinishText : the text to show the player once the quest has completed.
+
+FinishText for the quest (in maroon) : 
+
+![quest-8](https://user-images.githubusercontent.com/57635141/137598515-14a65d73-1f75-4b27-aac3-9db460dfc83e.png)
+
+This text is displayed when the quest can be finished (when the NPC has a blue icon) : 
+
+<img width="207" alt="quest-7" src="https://user-images.githubusercontent.com/57635141/137598527-39ec51d9-31fc-42bf-acce-36f0bfcfffd8.png">
+
+- QuestDependency : if this quest is dependent on other quests being done first then the name(s) of those quests should be here. This can be null if no dependencies.	 
+- AllowedClasses : player classes that can get this quest
+- ClassType : any class of type IDataQuestStep which is called on each quest step and when the quest is finished.  You can optionally include additional data to be used by the custom step.  Example:  DOL.Storm.MyCustomStep|some_additonal_data
+
 - RewardMoney : serialized list of money rewarded for each step.  All steps must have a value, 0 is ok.
 - RewardXP : serialized list of XP rewarded each step.  All steps must have a value, 0 is ok.
+
+Reward XP for the quest (in orange) : 
+
+![quest-9](https://user-images.githubusercontent.com/57635141/137598538-03ae0421-c020-4b22-91f4-49f5f71e3526.png)
+
+The XP points are added to the current total XP point of the character : 
+
+![quest-10](https://user-images.githubusercontent.com/57635141/137598541-6a667a65-5456-4194-8f99-73425b60f7be.png)
+
+
 - RewardCLXP : serialized list of CLXP rewarded each step.  All steps must have a value, 0 is ok.
 - RewardRP : serialized list of RP rewarded each step.  All steps must have a value, 0 is ok.
 - RewardBP : serialized list of XP rewarded each step.  All steps must have a value, 0 is ok.
 - OptionalRewardItemTemplates : a serialized list of optional rewards to be presented to the player at the end of a Reward quest. The first value must be a number from 0 to 8 followed by the item list.  ex: 2id_nb|id_nb  For quests without optional rewards this field can be null.
 - FinalRewardItemTemplates : a serialized list of rewards to be given to the player at the end of a quest.  For quests without rewards this field can be null.
 
-- FinishText : the text to show the player once the quest has completed.
-- QuestDependency : if this quest is dependent on other quests being done first then the name(s) of those quests should be here. This can be null if no dependencies.
-	 
-- AllowedClasses : player classes that can get this quest
-- ClassType : any class of type IDataQuestStep which is called on each quest step and when the quest is finished.  You can optionally include additional data to be used by the custom step.  Example:  DOL.Storm.MyCustomStep|some_additonal_data
 
+# SQL script to insert the data : 
 
-![quest-4](https://user-images.githubusercontent.com/57635141/137598488-b3ba48d1-d449-487e-be5a-710619ea0fa8.png)
-
-![quest-5](https://user-images.githubusercontent.com/57635141/137598492-fe2b3a80-f5d5-4a83-a334-2ffd2fe8ebdc.png)
-
-![quest-6](https://user-images.githubusercontent.com/57635141/137598500-9284f04e-2a05-4d17-a9d1-f88ad81220ac.png)
-
-<img width="207" alt="quest-7" src="https://user-images.githubusercontent.com/57635141/137598527-39ec51d9-31fc-42bf-acce-36f0bfcfffd8.png">
-
-![quest-8](https://user-images.githubusercontent.com/57635141/137598515-14a65d73-1f75-4b27-aac3-9db460dfc83e.png)
-
-![quest-9](https://user-images.githubusercontent.com/57635141/137598538-03ae0421-c020-4b22-91f4-49f5f71e3526.png)
-
-![quest-10](https://user-images.githubusercontent.com/57635141/137598541-6a667a65-5456-4194-8f99-73425b60f7be.png)
-
-
+Please note the ID must be unique in the database : 
 
 `INSERT INTO dataquest `
 `(ID, Name, StartType, StartName, StartRegionID, `
@@ -124,4 +149,9 @@ Empty values || are ok.
 	`NULL, NULL, `
 	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');`
 
-# 
+# Improvements 
+
+A Dataquest creation would be possible to be done via DOLToolbox but currently this tool is not fully compatible and need some rework.
+
+
+
