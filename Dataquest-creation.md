@@ -6,6 +6,23 @@ A sample quest named "[Journey] Welcome to Albion" is now available from the db-
 
 Via a SQL client, you can insert the quest data : 
 
+![SQL-legends](https://user-images.githubusercontent.com/57635141/137598345-c58331cd-03fe-4f51-948c-f38bbe346948.png)
+
+Below is the explanation of the various part of the quest : 
+
+Each Quest should have a complete set of startup parameters:
+
+Name, StartType, StartName, StartRegionID, AcceptText and Description.  These determine who offers the quest and what text is displayed to the player considering accepting the quest.  
+
+Once a quest is started each step behaves in a set order : 
+Source -> Target -> Advance to Next Step 
+
+Step 1 is considered the first step, and for each step Source is considered who started the Step and Target is considered who ends the Step. 
+For each Step the following columns must have serialized values, separated by | for each Step, including Step 1.  
+If the last value for any step is empty then the string should end with a double pipe ||
+
+
+
 `INSERT INTO dataquest `
 `(ID, Name, StartType, StartName, StartRegionID, `
 `AcceptText, Description, `
@@ -28,10 +45,5 @@ Via a SQL client, you can insert the quest data :
 	`NULL, NULL, NULL, `
 	`NULL, NULL, `
 	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');`
-
-Below is the explanation of the various part of the quest : 
-
-![SQL-legends](https://user-images.githubusercontent.com/57635141/137598345-c58331cd-03fe-4f51-948c-f38bbe346948.png)
-
 
 # 
