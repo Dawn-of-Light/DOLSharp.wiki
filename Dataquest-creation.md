@@ -14,6 +14,14 @@ Each Quest should have a complete set of startup parameters:
 
 - Name : name of the quest
 - StartType : type of quest 
+  - Standard (0) : Talk to npc, accept quest, go through steps
+  - Collection (1) : Player turns drops into npc for xp, quest not added to player quest log, has no steps
+  - AutoStart (2) : Standard quest is auto started simply by interacting with start object
+  - KillComplete (3) : Killing the Start living grants and finished the quest, similar to One Time Drops
+  - InteractComplete (4) : Interacting with start object grants and finishes the quest
+  - SearchStart (5) : Quest is started by searching in the designated QuestSearchArea
+  - RewardQuest (200) : A reward quest, where reward dialog is given to player on quest offer and complete.
+
 - StartName : who offers the quest 
 - StartRegionID : region of who offers the quest 
 - AcceptText : what text is displayed to the player considering accepting the quest
