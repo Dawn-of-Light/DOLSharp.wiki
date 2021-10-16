@@ -27,6 +27,11 @@ StartName of the quest :
 
 ![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
 
+Description of the quest (Summary below) :
+
+
+![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
+
 
 Once a quest is started each step behaves in a set order : 
 Source -> Target -> Advance to Next Step 
@@ -69,8 +74,6 @@ Empty values || are ok.
 - AllowedClasses : player classes that can get this quest
 - ClassType : any class of type IDataQuestStep which is called on each quest step and when the quest is finished.  You can optionally include additional data to be used by the custom step.  Example:  DOL.Storm.MyCustomStep|some_additonal_data
 
-
-![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
 
 ![quest-4](https://user-images.githubusercontent.com/57635141/137598488-b3ba48d1-d449-487e-be5a-710619ea0fa8.png)
 
