@@ -27,16 +27,15 @@ Each Quest should have a complete set of startup parameters:
 - AcceptText : what text is displayed to the player considering accepting the quest
 - Description : description of the quest 
 
-Name of the quest : 
+Name of the quest (in red) : 
 
 ![quest-2](https://user-images.githubusercontent.com/57635141/137598477-f62d058a-c3d7-4ab1-892a-710c122b9eab.png)
 
-StartName of the quest : 
+StartName of the quest (in yellow) : 
 
 ![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
 
-Description of the quest (Summary below) :
-
+Description of the quest (in white) :
 
 ![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
 
