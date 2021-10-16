@@ -19,6 +19,13 @@ Each Quest should have a complete set of startup parameters:
 - AcceptText : what text is displayed to the player considering accepting the quest
 - Description : description of the quest 
 
+Name of the quest : 
+![quest-2](https://user-images.githubusercontent.com/57635141/137598477-f62d058a-c3d7-4ab1-892a-710c122b9eab.png)
+
+StartName of the quest : 
+![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
+
+
 Once a quest is started each step behaves in a set order : 
 Source -> Target -> Advance to Next Step 
 
@@ -60,10 +67,6 @@ Empty values || are ok.
 - AllowedClasses : player classes that can get this quest
 - ClassType : any class of type IDataQuestStep which is called on each quest step and when the quest is finished.  You can optionally include additional data to be used by the custom step.  Example:  DOL.Storm.MyCustomStep|some_additonal_data
 
-
-![quest-1](https://user-images.githubusercontent.com/57635141/137598464-4e7ac8df-6172-4874-bd66-f04e9f1df112.png)
-
-![quest-2](https://user-images.githubusercontent.com/57635141/137598477-f62d058a-c3d7-4ab1-892a-710c122b9eab.png)
 
 ![quest-3](https://user-images.githubusercontent.com/57635141/137598482-cb27320d-c9fd-49da-bed8-3be46e8ba61b.png)
 
