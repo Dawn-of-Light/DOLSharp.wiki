@@ -112,7 +112,7 @@ Reward XP for the quest (in orange) :
 
 ![quest-9](https://user-images.githubusercontent.com/57635141/137598538-03ae0421-c020-4b22-91f4-49f5f71e3526.png)
 
-The XP points are added to the current total XP point of the character : 
+The XP points are added to the current total XP points of the character : 
 
 ![quest-10](https://user-images.githubusercontent.com/57635141/137598541-6a667a65-5456-4194-8f99-73425b60f7be.png)
 
