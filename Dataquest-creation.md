@@ -29,5 +29,9 @@ Via a SQL client, you can insert the quest data :
 	`NULL, NULL, `
 	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');`
 
+Below is the explanation of the various part of the quest : 
+
+![SQL-legends](https://user-images.githubusercontent.com/57635141/137598345-c58331cd-03fe-4f51-948c-f38bbe346948.png)
+
 
 # 
