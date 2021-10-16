@@ -6,7 +6,7 @@ A sample quest named "[Journey] Welcome to Albion" is now available from the db-
 
 Via a SQL client, you can insert the quest data : 
 
-`INSERT INTO `dataquest` `
+``INSERT INTO `dataquest` `
 `(`ID`, `Name`, `StartType`, `StartName`, `StartRegionID`, `
 ``AcceptText`, `Description`, `
 ``SourceName`, `SourceText`, `
@@ -27,6 +27,6 @@ Via a SQL client, you can insert the quest data :
 	`1, 10, '0', '30', `
 	`NULL, NULL, NULL, `
 	`NULL, NULL, `
-	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');`
+	`'Simple enough, is it not ?', NULL, NULL, NULL, '2000-01-01 00:00:00');``
 
 # 
