@@ -136,6 +136,15 @@ The XP points are added to the current total XP points of the character :
 - FinalRewardItemTemplates : a serialized list of rewards to be given to the player at the end of a quest.  For quests without rewards this field can be null.
 
 
+# Refresh the quest information on the server 
+
+To refresh the quest information without doing a restart of the server, you need to select the start NPC and launche the below command  : 
+
+/mob refreshquests 
+
+![quest](https://user-images.githubusercontent.com/57635141/137949489-4027ace7-7048-48c4-af2d-62b2bd6d0e13.PNG)
+
+
 # SQL script to insert the data : 
 
 Please note the ID must be unique in the database : 
@@ -165,7 +174,18 @@ Please note the ID must be unique in the database :
 
 # Improvements 
 
-A Dataquest creation would be possible to be done via DOLToolbox but currently this tool is not fully compatible and need some rework.
+The DOLToolbox has been enhanced and should be available soon to allow Dataquest creation and update.
+
+Below are the generatl information for the quest, with the step 1 details and finally the step 2 details : 
+
+Step 1 
+
+![doltoolbox-1](https://user-images.githubusercontent.com/57635141/137948514-b19553fb-d1f7-4075-b02e-a45b7378da34.png)
+
+Step 2 
+
+![doltoolbox-2](https://user-images.githubusercontent.com/57635141/137948834-c77eddbd-c2d6-4505-bb4b-afdc568640dc.png)
+
 
 
 
