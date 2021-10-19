@@ -138,7 +138,7 @@ The XP points are added to the current total XP points of the character :
 
 # Refresh the quest information on the server 
 
-To refresh the quest information without doing a restart of the server, you need to select the start NPC and launche the below command  : 
+To refresh the quest information without doing a restart of the server, you need to select the start NPC and launch the below command  : 
 
 /mob refreshquests 
 
@@ -176,15 +176,15 @@ Please note the ID must be unique in the database :
 
 The DOLToolbox has been enhanced and should be available soon to allow Dataquest creation and update.
 
-Below are the generatl information for the quest, with the step 1 details and finally the step 2 details : 
+Below are the general information for the quest, with the step 1 details and finally the step 2 details : 
 
 Step 1 
 
-![doltoolbox-1](https://user-images.githubusercontent.com/57635141/137948514-b19553fb-d1f7-4075-b02e-a45b7378da34.png)
+![doltoolbox-1](https://user-images.githubusercontent.com/57635141/137952850-c530e437-7ece-4a93-8bd7-209700264592.png)
 
 Step 2 
 
-![doltoolbox-2](https://user-images.githubusercontent.com/57635141/137948834-c77eddbd-c2d6-4505-bb4b-afdc568640dc.png)
+![doltoolbox-2](https://user-images.githubusercontent.com/57635141/137952939-5cb7c22c-3724-44ba-afa9-75cfcee5e705.png)
 
 
 
