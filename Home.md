@@ -32,6 +32,7 @@
 + [Teleporters](Add-Teleporter)
 + [Discovering Mob/NPCTemplate tables](Mob-NPCTemplate)
 + [Jump points](Jump-points)
++ [Gloc and loc conversion](Gloc-and-loc-conversion)
 
 ## Coding : 
 
