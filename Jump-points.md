@@ -1,8 +1,20 @@
 They are ordered by: Zone Name, Loc Name, X, Y, Z, RegionID 
 <br>
-<br><b>Albion</b> 
+<br><b>RVR Zones </b>
 <br>Battlegrounds 
 <br>Caledonia - BG3 Albion - 38113 - 53507 - 4160 - 166 
+<br>RVR Zone 
+<br>Castle Excalibur - Relic - 36084 - 15034 - 5657 
+<br>Snowdania Fortress - Relic - 35592 - 47119 - 7589 
+<br>Caer Benowych - merchants fort - 53394 - 59257 - 6238 
+<br>Caer Erasleigh - Fort - 55148 - 16656 - 6139 
+<br>Caer Sursbrooke - Fort - 17418 - 15023 - 5848 
+<br>Caer Hurbury - Fort - 48239 - 35032 - 4960 
+<br>Caer Berkstaed - Fort - 19124 - 36517 - 5813 
+<br>Caer Boldiam - Fort - 58177 - 55934 - 6531 
+<br>Caer Renaris - Fort - 15036 - 11 993 - 4640
+
+<br><b>Albion</b> 
 <br>Classic 
 <br>Avalon Marsh - Marsh Keep - 470978 - 630590 - 1712 - 1 
 <br>Black Mtns. North - Linn Barfog - 484380 - 396874 - 2200 - 1 
@@ -213,14 +225,3 @@ They are ordered by: Zone Name, Loc Name, X, Y, Z, RegionID
 <br>Faraheim - Hagall - 378648 - 384880 - 0 - 151 
 <br>Gripklosa Mountains - Bjarkan - 288928 - 302560 - 0 - 151 
 <br>
-<br>RVR Zones 
-<br>RVR Zone 
-<br>Castle Excalibur - Relic - 36084 - 15034 - 5657 
-<br>Snowdania Fortress - Relic - 35592 - 47119 - 7589 
-<br>Caer Benowych - merchants fort - 53394 - 59257 - 6238 
-<br>Caer Erasleigh - Fort - 55148 - 16656 - 6139 
-<br>Caer Sursbrooke - Fort - 17418 - 15023 - 5848 
-<br>Caer Hurbury - Fort - 48239 - 35032 - 4960 
-<br>Caer Berkstaed - Fort - 19124 - 36517 - 5813 
-<br>Caer Boldiam - Fort - 58177 - 55934 - 6531 
-<br>Caer Renaris - Fort - 15036 - 11 993 - 4640
