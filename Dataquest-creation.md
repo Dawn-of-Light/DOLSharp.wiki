@@ -186,7 +186,6 @@ Step 2
 
 ![doltoolbox-2](https://user-images.githubusercontent.com/57635141/137952939-5cb7c22c-3724-44ba-afa9-75cfcee5e705.png)
 
-You can download this tool on the [following link](https://github.com/Dawn-of-Light/DOLToolbox/releases/download/1.0.0.1/DOLToolbox_Release.zip).
-
+The download of this tool will be proposed soon.
 
 
