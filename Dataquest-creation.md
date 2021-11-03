@@ -174,7 +174,7 @@ Please note the ID must be unique in the database :
 
 # Improvements 
 
-The DOLToolbox has been enhanced and should be available soon to allow Dataquest creation and update.
+The DOLToolbox has been enhanced to allow Dataquest creation and update.
 
 Below are the general information for the quest, with the step 1 details and finally the step 2 details : 
 
@@ -186,6 +186,7 @@ Step 2
 
 ![doltoolbox-2](https://user-images.githubusercontent.com/57635141/137952939-5cb7c22c-3724-44ba-afa9-75cfcee5e705.png)
 
+You can download this tool on the [following link](https://github.com/Dawn-of-Light/DOLToolbox/releases/download/1.0.0.1/DOLToolbox_Release.zip).
 
 
 
