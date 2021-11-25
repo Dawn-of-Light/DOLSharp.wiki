@@ -101,4 +101,9 @@ You can use PlayOnLinux for that purpose
 
 ## Connect from MacOS 
 
-You can use PlayOnMac for that purpose
+Wine32on64 will be needed on MacOS equal or above to Mojave : https://github.com/Gcenx/homebrew-wine
+More information to come for the installation details.
+
+You can also use PlayOnMac but it requires some tricks :)
+
+
