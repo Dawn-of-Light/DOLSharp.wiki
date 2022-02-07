@@ -12,6 +12,6 @@ If you have registered your new server to [DAOC Portal](http://www.dolserver.net
 3. Activate your server status : 
 - serverlistupdate_enabled : set to True
 
-4. Restart your server
+4. Restart your server <br>
 A regular sending of your server's status will be done to DAOC Portal server (on/off, number of players...)
  
