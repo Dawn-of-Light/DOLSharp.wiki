@@ -97,7 +97,7 @@ The below information must be indicated : <br>
 
 ## Connect from Linux 
 
-You can use PlayOnLinux for that purpose
+Wine or PlayOnLinux can be used for that purpose
 
 ## Connect from MacOS 
 
