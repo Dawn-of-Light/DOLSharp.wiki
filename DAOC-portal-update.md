@@ -1,4 +1,4 @@
-If you have registered your new server to DAOC [Portal](https://github.com/Loki1976/DOL-Custom-Scripts) you can setup your server status to this portal like below.
+If you have registered your new server to [DAOC Portal](https://github.com/Loki1976/DOL-Custom-Scripts) you can setup your server status to this portal like below.
 
 1. Check in the "serverproperty" table the "Key" starting with the wording '%serverlistupdate%' and you should have:
 - serverlistupdate_enabled : indicates if your server status is activated (False by default)
