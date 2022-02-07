@@ -24,7 +24,7 @@
 + [Restrict Auto-Account creation](Restrict-Auto-Account-creation)
 + [Database type setup](Database)
 + [Backup the database](backup-database)
-+ [DAOC Portal Update](doc-portal-update)
++ [DAOC Portal Update](daoc-portal-update)
 
 ## Server customization 
 
