@@ -15,7 +15,7 @@ Then, install the game on a dedicated folder on your machine (note: you don't ne
 
 The DAOC Portal installation requires some manual actions as explained below.<br>
 
-Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/yzoz22lugdjt4dz/DAoC_Portal.zip/file)</b>.<br> There's an [MSI installer file](https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download) available however I recommend to download the zip version to avoid any issue as indicated on this [Los Ojos Rojos article](http://losojos-001-site1.btempurl.com/Guides/Server/win10server). <br>
+Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/12s7yvh604ot0lv/DAOC_Portal.zip/file)</b>.<br> There's an [MSI installer file](https://sourceforge.net/projects/dolserver/files/DAOC%20Portal/DAoCPortalSetup.msi/download) available however I recommend to download the zip version to avoid any issue as indicated on this [Los Ojos Rojos article](http://losojos-001-site1.btempurl.com/Guides/Server/win10server). <br>
 
 As of today, the official game client is using the version 1.127 of the game.dll. This version is not fully compatible with the latest DOL Server, that's why you will need to downgrade this file : download the [corresponding zip archive](https://www.mediafire.com/file/q3f8cbq1ir3zmzr/game-dll.zip/file) which is containing some older versions of the game.dll (1.109, 1.124, 1.125) and extract it in a specific folder.<br>
 
