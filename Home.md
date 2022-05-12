@@ -50,5 +50,6 @@
 + [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html)
 + [DOL ToolBox](https://github.com/Dawn-of-Light/DOLToolbox)
 + [Excidio Charplaner](http://www.excidio.net/charplaner/)
++ [Uthgard Charbuilder](http://play.nixian.eu/index.php?page=charbuilder) oriented for 1.65
 + [Moras Equipment Planer](https://github.com/DigitalBox98/Moras.Net/releases) for spellcraft 
 + [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay 
