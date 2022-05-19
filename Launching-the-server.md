@@ -34,7 +34,7 @@ After a few minutes the message "GameServer is now open for connections!" is dis
 Nice !
 
 
-## Release for NetCore
+## Alpha release for NetCore
 
 Go in the release directory of your DOL server and launch the program "DOLServer.exe" via dotnet command : 
 
