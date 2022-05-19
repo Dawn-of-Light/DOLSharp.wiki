@@ -42,5 +42,5 @@ Go in the release directory of your DOL server and launch the program "DOLServer
 
 After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
 
-Nice !
+Well done !
 
