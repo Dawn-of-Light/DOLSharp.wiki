@@ -6,7 +6,7 @@ Go to the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp) where you
 
 [[/images/dol-1.png]]
 
-Click on the latest release available and download the <b>"DOLServer_net45_release.zip"</b> : 
+Click on the latest release available and download the <b>"DOLServer_net45_Release.zip"</b> : 
 
 [[/images/dol-2.png]]
 
