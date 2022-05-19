@@ -34,4 +34,13 @@ After a few minutes the message "GameServer is now open for connections!" is dis
 Nice !
 
 
+## Release for NetCore
+
+Go in the release directory of your DOL server and launch the program "DOLServer.exe" via dotnet command : 
+
+dotnet DOLServer.dll
+
+After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
+
+Nice !
 
