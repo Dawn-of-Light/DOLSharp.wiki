@@ -87,7 +87,7 @@ Below is for informative purpose the "serverconfig.xml" file generated in the "c
 
 ## On MacOS
 
-Edit the "serverconfig.xml" file in the "config" directory as below : 
+Create the "config" directory and inside this folder, edit the "serverconfig.xml" file in the "config" directory as below : 
 
     <?xml version="1.0" standalone="yes"?>
     <root>
