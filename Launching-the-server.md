@@ -38,7 +38,7 @@ Nice !
 
 Go in the release directory of your DOL server and launch the program "DOLServer.exe" via dotnet command : 
 
-dotnet DOLServer.dll
+    dotnet DOLServer.dll
 
 After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
 
