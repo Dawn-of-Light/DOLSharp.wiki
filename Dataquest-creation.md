@@ -1,8 +1,10 @@
 A Dataquest represents a quest which can be created by inserting records directly in the "dataquest" table (compared to Scripted Quests which requires some coding).
 
-A sample quest named "[Journey] Welcome to Albion" is now available from the db-public database for learning purpose. 
+Two sample quests are now available from the db-public database for learning purpose : 
+- "[Journey] Welcome to Albion" 
+- "Black Bear Threat quest" for Mercenary, Cleric and Minstrel
 
-This quest can be achieved for characters between level 1 to 10.
+These quests can be achieved for characters between level 1 to 10.
 
 # How to create a new dataquest ?
 
