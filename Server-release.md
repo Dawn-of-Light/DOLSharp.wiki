@@ -8,7 +8,8 @@ Go to the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp) where you
 
 Click on the latest release available and download the <b>"DOLServer_net45_Release.zip"</b> : 
 
-(https://user-images.githubusercontent.com/57635141/169347711-3b91fed3-7069-4629-a0a4-09534cc71cbd.png)
+<img width="407" alt="release" src="https://user-images.githubusercontent.com/57635141/169347711-3b91fed3-7069-4629-a0a4-09534cc71cbd.png">
+
 
 
 Extract this archive file in a dedicated directory for your DOL server.
