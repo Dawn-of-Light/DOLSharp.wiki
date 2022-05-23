@@ -47,7 +47,7 @@ As prerequisite, you will need :
 
 To install Dawn-of-Light package, add the URL http://digital.box.free.fr/dsm7 in the packages source preferences under DSM 7.
 
-If you model of NAS is braswell based, you should see the package available in the community tab : 
+If your model of NAS is braswell based, you should see the package available in the community tab : 
 
 <img width="1085" alt="paquets" src="https://user-images.githubusercontent.com/57635141/169817416-cb72d11e-8100-4632-a018-a395581c0f72.png">
 
@@ -60,6 +60,12 @@ Then you should see a warning message to confirm.
 Once done, you need to indicate in the below screen your MariaDB user (root is default), password, port (3306 is default) and your NAS local IP address : 
 
 <img width="693" alt="install-3" src="https://user-images.githubusercontent.com/57635141/169818318-0121def4-5e92-450a-b366-7621c9b26ddd.png">
+
+The next screen is about the database content feeding for the game content (monsters, classes, spells, zones...) : a database named "dol" will be created for that.
+
+Tick the first option to retrieve the data from the community project [Eve of Darkness](https://github.com/Eve-of-Darkness/db-public)
+
+<img width="690" alt="install-4" src="https://user-images.githubusercontent.com/57635141/169818872-e24ef96c-2981-42e8-9fae-bcbd79575ff8.png">
 
 
 
