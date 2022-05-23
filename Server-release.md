@@ -77,14 +77,18 @@ The server will take a few minutes to be installed (database feeding) and a few 
 
 You can check that the server is really started by checking the logs : 
 
- cd /var/packages/dol/var
+```
+ cd /var/packages/dol/var 
  cat dol.log | grep "Server is now open"
+```
 
 <img width="477" alt="launch-2" src="https://user-images.githubusercontent.com/57635141/169819842-152be2df-ca29-4329-b08a-39c250b42177.png">
 
 If it's not the case, you can launche the below command : 
 
+```
   tail -f dol.log
+```
 
 And check to have the message indicating the server is waiting for connections : 
 
