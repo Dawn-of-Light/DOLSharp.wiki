@@ -26,7 +26,7 @@ Proceed on the same way than for Windows10, via the [DOL github repo](https://gi
 Extract this archive file in a dedicated directory for your DOL server.
 
 
-## Optional release for NetCore
+## Alpha release for NetCore
 
 An alpha release is available for .NetCore. 
 
