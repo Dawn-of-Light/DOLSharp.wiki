@@ -67,6 +67,36 @@ Tick the first option to retrieve the data from the community project [Eve of Da
 
 <img width="690" alt="install-4" src="https://user-images.githubusercontent.com/57635141/169818872-e24ef96c-2981-42e8-9fae-bcbd79575ff8.png">
 
+Please note that if you uninstall the package and install it again, you just need to tick the second option. Indeed the dol database is not deleted when the package is uninstalled.
 
+Confirm the next screen to install and launch the server.
 
+The server will take a few minutes to be installed (database feeding) and a few minutes to be launched completely.
+
+<img width="550" alt="launch-1" src="https://user-images.githubusercontent.com/57635141/169819390-7bb51260-20f1-4a7d-9357-5cc43ef0069b.png">
+
+You can check that the server is really started by checking the logs : 
+
+ cd /var/packages/dol/var
+ cat dol.log | grep "Server is now open"
+
+<img width="477" alt="launch-2" src="https://user-images.githubusercontent.com/57635141/169819842-152be2df-ca29-4329-b08a-39c250b42177.png">
+
+If it's not the case, you can launche the below command : 
+
+  tail -f dol.log
+
+And check to have the message indicating the server is waiting for connections : 
+
+<img width="643" alt="launch-3" src="https://user-images.githubusercontent.com/57635141/169820023-4d5ef00e-51d7-4e6c-93a5-f59319e15f86.png">
+
+That's it !
+
+A last note : if you need to uninstall completely DOL on your NAS, you will need to remove manually the dol database : 
+
+  mysql -u root -p 
+
+Then : 
+
+ drop database dol;
 
