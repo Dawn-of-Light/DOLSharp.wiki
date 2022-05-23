@@ -84,7 +84,7 @@ You can check that the server is really started by checking the logs :
 
 <img width="477" alt="launch-2" src="https://user-images.githubusercontent.com/57635141/169819842-152be2df-ca29-4329-b08a-39c250b42177.png">
 
-If it's not the case, you can launche the below command : 
+If it's not the case, you can launch the below command : 
 
 ```
   tail -f dol.log
