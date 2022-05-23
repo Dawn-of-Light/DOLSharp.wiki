@@ -42,7 +42,7 @@ Extract this archive file in a dedicated directory for your DOL server.
 As a prerequisite, you will need : 
 - MariaDB installed (standard package available)
 - Mono installed (package available from https://synocommunity.com/packages)
-- At least 2 Mb of memory on your NAS (4 Mb preferred)
+- At least 4 Gb of memory on your NAS 
 - DSM 7 and braswell architecture
 
 To install Dawn-of-Light package, add the URL http://digital.box.free.fr/dsm7 in the packages source preferences under DSM7.
