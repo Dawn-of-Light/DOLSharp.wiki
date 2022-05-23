@@ -35,3 +35,17 @@ Click on the latest release available and download the <b>"DOLServer_NetCore_Alp
 ![Release](https://user-images.githubusercontent.com/57635141/169348395-26f0d8ef-908f-40b2-8ede-4a85c44debc7.png)
 
 Extract this archive file in a dedicated directory for your DOL server.
+
+
+## Alpha release for NAS Synology
+
+As prerequisite, you will need : 
+- MariaDB installed (standard package available)
+- Mono installed (package available from https://synocommunity.com/packages)
+- At least 2 Mb of memory on your NAS (4 Mb preferred)
+- DSM 7
+
+To install Dawn-of-Light package, add the URL http://digital.box.free.fr/dsm7 in the packages source preferences under DSM 7.
+
+
+
