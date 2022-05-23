@@ -98,9 +98,12 @@ That's it !
 
 A last note : if you need to uninstall completely DOL on your NAS, you will need to remove manually the dol database : 
 
+```
   mysql -u root -p 
+```
 
 Then : 
 
+```
  drop database dol;
-
+```
