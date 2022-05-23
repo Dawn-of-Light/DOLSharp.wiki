@@ -51,5 +51,16 @@ If you model of NAS is braswell based, you should see the package available in t
 
 <img width="1085" alt="paquets" src="https://user-images.githubusercontent.com/57635141/169817416-cb72d11e-8100-4632-a018-a395581c0f72.png">
 
+Click on the package and the "Install" button.
+
+<img width="559" alt="install-1" src="https://user-images.githubusercontent.com/57635141/169817983-b82410bb-c954-4d6a-be89-9f48817dbdb1.png">
+
+Then you should see a warning message to confirm.
+
+Once done, you need to indicate in the below screen your MariaDB user (root is default), password, port (3306 is default) and your NAS local IP address : 
+
+<img width="693" alt="install-3" src="https://user-images.githubusercontent.com/57635141/169818318-0121def4-5e92-450a-b366-7621c9b26ddd.png">
+
+
 
 
