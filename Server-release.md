@@ -94,7 +94,10 @@ And check to have the message indicating the server is waiting for connections :
 
 <img width="643" alt="launch-3" src="https://user-images.githubusercontent.com/57635141/169820023-4d5ef00e-51d7-4e6c-93a5-f59319e15f86.png">
 
-That's it !
+The server should take around 1.2 Gb of memory : 
+
+![memory](https://user-images.githubusercontent.com/57635141/169821887-58d639ba-858e-4e95-b89f-6c5b706773d8.png)
+
 
 A last note : if you need to uninstall completely DOL on your NAS, you will need to remove manually the dol database : 
 
