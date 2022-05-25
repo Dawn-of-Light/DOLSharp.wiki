@@ -215,6 +215,10 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>/keep realm <newRealm> to change the realm of the keep
 <br>/keep radius <NewRadius(0 is default)> to change the radius of a keep
 <br>
+<br><b>Command keepguard:</b>
+<br>/keepguard create lord : create a lord for the keep
+<br>/keepguard create hastener : create a hastener for the keep
+<br>
 <br>The Command /harm :
 <br>/harm <Number> : harms the player or mob for the ammount
 <br>
@@ -270,7 +274,6 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>/gmhelp
 <br>/instance
 <br>/kick or /k
-<br>/keepguard
 <br>/language change your server language
 <br>/merchant
 <br>/minorelic
