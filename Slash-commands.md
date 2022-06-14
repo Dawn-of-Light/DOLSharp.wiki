@@ -211,7 +211,7 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>/keep baselevel <level> to change the baselevel of the keep
 <br>/keep save to save keeps into the DB
 <br>/keep addteleporter to create a teleporter stone
-<br>/keep addbanner <realm/guild> to create a banner
+<br>/keep addbanner realm to create a realm banner for a keep
 <br>/keep realm <newRealm> to change the realm of the keep
 <br>/keep radius <NewRadius(0 is default)> to change the radius of a keep
 <br>
