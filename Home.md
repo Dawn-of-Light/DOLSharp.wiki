@@ -53,4 +53,5 @@
 + [Uthgard Charbuilder](http://play.nixian.eu/index.php?page=charbuilder) oriented for 1.65
 + [Moras Equipment Planer](https://github.com/DigitalBox98/Moras.Net/releases) for spellcraft 
 + [Color item codes](http://herald.uthgard.net/daoc/list.php?view=item%20colors) 
-+ [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay 
++ [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay
++ [Mob models](http://losojos-001-site1.btempurl.com/ModelViewer/MobModels) to have the model ids for the mobs
