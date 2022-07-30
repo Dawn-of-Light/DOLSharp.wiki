@@ -128,7 +128,7 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br><b>Command Mob for NPC equipment:</b>
 <br>/mob equiptemplate create : create a new equipment template 
 <br>/mob equiptemplate add "slot" "model" "color" "effect" : add model "model" to slot "slot" for equipment template (optional "color" and "effect")
-<br>slot values : righthand, lefthand, twohanded, distance, head, hands, boots, torso, legs, arms, jewels, cloak, neck, belt, leftbracer, rightbracer, leftring, rightring, rightring
+<br>- <i>slot values : righthand, lefthand, twohanded, distance, head, hands, boots, torso, legs, arms, jewels, cloak, neck, belt, leftbracer, rightbracer, leftring, rightring, rightring</i>
 <br>/mob equiptemplate save "template_name" : save equipment template to DB 
 <br>/mob equiptemplate load "Id" : Loads the Equipment Template "Id" on The Mob
 <br>
