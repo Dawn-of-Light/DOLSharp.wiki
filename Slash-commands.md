@@ -98,10 +98,6 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>/mob movehere : Moves The Mob to Where you are standing
 <br>/mob size <1-255> : Changes Mob Size
 <br>/mob speed {Number} : Sets Mobs Speed
-<br>/mob equiptemplate create : create a new equipment template 
-<br>/mob equiptemplate add torso 46 : add model 46 to slot torso for equipment template 
-<br>/mob equiptemplate save "template_name" : save equipment template to DB 
-<br>/mob equiptemplate load "Id" : Loads the Equipment Template "Id" on The Mob
 <br>/mob ghost : Makes the Mob Transperent
 <br>/mob aggro <0...100%> : Sets the Aggro Range
 <br>/mob name <Name> :Sets The Mobs Name
@@ -128,6 +124,12 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>/mob hood toggle hood visability
 <br>/mob gender <0=neutral 1= male 2=female>
 <br>/mob path <PathID> associate the mob to specified path
+<br>
+<br><b>Command Mob for NPC equipment:</b>
+<br>/mob equiptemplate create : create a new equipment template 
+<br>/mob equiptemplate add torso 46 : add model 46 to slot torso for equipment template 
+<br>/mob equiptemplate save "template_name" : save equipment template to DB 
+<br>/mob equiptemplate load "Id" : Loads the Equipment Template "Id" on The Mob
 <br>
 <br><b>For a Custom script mob it would look like this :</b>
 <br>/mob create DOL.GS.Trainer.warlockTrainer
