@@ -41,7 +41,7 @@ Extract this archive file in a dedicated directory for your DOL server.
 
 As a prerequisite, you will need : 
 - MariaDB installed (standard package available)
-- Mono installed (package available from https://synocommunity.com/packages)
+- Dotnet 6 installed (package available from https://synocommunity.com/packages)
 - At least 4 Gb of memory on your NAS 
 - DSM 7 and braswell architecture
 
