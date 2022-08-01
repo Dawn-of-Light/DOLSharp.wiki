@@ -10,7 +10,29 @@ A DOS console should appear and after a few minutes the message "GameServer is n
 
 Nice job !
 
-## On Linux 
+## On Linux (dotnet)
+
+Go in the release directory of your DOL server and launch the program "DOLServer" via dotnet command : 
+
+    dotnet DOLServer.dll
+
+After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
+
+Well done !
+
+
+## On MacOS 
+
+Go in the release directory of your DOL server and launch the program "DOLServer" via dotnet command : 
+
+    dotnet DOLServer.dll
+
+After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
+
+Nice !
+
+
+## Old version using mono
 
 Go in the release directory of your DOL server and launch the program "DOLServer.exe" via mono : 
 
@@ -23,24 +45,5 @@ After a few minutes the message "GameServer is now open for connections!" is dis
 Great job !
 
 
-## On MacOS 
 
-Go in the release directory of your DOL server and launch the program "DOLServer.exe" via mono : 
-
-    mono --gc=sgen --server DOLServer.exe
-
-After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
-
-Nice !
-
-
-## Alpha release for NetCore
-
-Go in the release directory of your DOL server and launch the program "DOLServer.exe" via dotnet command : 
-
-    dotnet DOLServer.dll
-
-After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
-
-Well done !
 
