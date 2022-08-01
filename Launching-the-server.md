@@ -21,7 +21,7 @@ After a few minutes the message "GameServer is now open for connections!" is dis
 Well done !
 
 
-## On MacOS 
+## On MacOS (dotnet)
 
 Go in the release directory of your DOL server and launch the program "DOLServer" via dotnet command : 
 
