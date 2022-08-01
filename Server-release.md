@@ -6,38 +6,38 @@ Go to the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp) where you
 
 [[/images/dol-1.png]]
 
-Click on the latest release available and download the <b>"DOLServer_net45_Release.zip"</b> : 
+Click on the latest release available and download the <b>"DOLServer_Release.zip"</b> : 
 
-![Release](https://user-images.githubusercontent.com/57635141/169348395-26f0d8ef-908f-40b2-8ede-4a85c44debc7.png)
+![image](https://user-images.githubusercontent.com/57635141/182241520-7aae4f5c-e980-4f07-8e1e-8bb597142765.png)
+
 
 
 Extract this archive file in a dedicated directory for your DOL server.
 
 ## On Linux
 
-Proceed on the same way than for Windows10, via the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp), and download the archive release named <b>"DOLServer_net45_Release.zip"</b>.
+Proceed on the same way than for Windows10, via the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp), and download the archive release named <b>"DOLServer_Release.zip"</b>.
 
 Extract this archive file in a dedicated directory for your DOL server.
 
 ## On MacOS
 
-Proceed on the same way than for Windows10, via the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp), and download the archive release named <b>"DOLServer_net45_Release.zip"</b>.
+Proceed on the same way than for Windows10, via the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp), and download the archive release named <b>"DOLServer_Release.zip"</b>.
 
 Extract this archive file in a dedicated directory for your DOL server.
 
 
-## Alpha release for NetCore
+## Old release for mono
 
-An alpha release is available for .NetCore. 
+Click on the latest release available and download the <b>"DOLServer_net45_Debug.zip"</b> : 
 
-Click on the latest release available and download the <b>"DOLServer_NetCore_Alpha_Debug.zip"</b> : 
+![image](https://user-images.githubusercontent.com/57635141/182241520-7aae4f5c-e980-4f07-8e1e-8bb597142765.png)
 
-![Release](https://user-images.githubusercontent.com/57635141/169348395-26f0d8ef-908f-40b2-8ede-4a85c44debc7.png)
 
 Extract this archive file in a dedicated directory for your DOL server.
 
 
-## Alpha release for NAS Synology
+## Release for NAS Synology
 
 As a prerequisite, you will need : 
 - MariaDB installed (standard package available)
