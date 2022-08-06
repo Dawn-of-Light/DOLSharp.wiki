@@ -137,6 +137,11 @@ The XP points are added to the current total XP points of the character :
 - OptionalRewardItemTemplates : a serialized list of optional rewards to be presented to the player at the end of a Reward quest. The first value must be a number from 0 to 8 followed by the item list.  ex: 2id_nb|id_nb  For quests without optional rewards this field can be null.
 - FinalRewardItemTemplates : a serialized list of rewards to be given to the player at the end of a quest.  For quests without rewards this field can be null.
 
+# Known variables
+
+&lt;Player&gt; : to indicate the name of the player <br>
+&lt;Class&gt; : to indicate the class of the player <br>
+ 
 
 # Refresh the quest information on the server 
 
