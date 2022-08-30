@@ -59,33 +59,9 @@ Create the "config" directory and inside this folder, edit the "serverconfig.xml
 
 Replace « IP » by your server’s local IP and « password » by your MariaDB root’s password.
 
-In case you're using mono under Linux, the program "DOLConfig.exe" can be executed to define the database link.
-
-First, you need to install mono : 
-
-    sudo apt install -y mono-complete
-
-Now launch the configuration tool : 
-
-    mono --gc=sgen --server DOLConfig.exe
-
-If there's no config directory, the below message is displayed : 
-
-[[/images/linux-link-1.png]]
-
-Confirm the message to go to next step : 
-
-[[/images/linux-link-2.png]]
-
 If you intend to have your client and server on the same machine for testing purpose, you can keep "IP Address" to "0.0.0.0". 
 
 Else you will have to indicate the local IP address of your machine where the DOL server will run or the external IP address if you intend to give access to external users.
-
-In the Database tab, you need to indicate the username "root" and his password to access your MariaDB database. You have also to select the "Database type" to "MySQL" : 
-
-[[/images/linux-link-3.png]]
-
-Once done, validate your settings with the "Save configuration" button and close the program.
 
 Your server is now ready to be launched !
 
