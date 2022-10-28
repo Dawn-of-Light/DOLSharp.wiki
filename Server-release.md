@@ -45,7 +45,7 @@ As a prerequisite, you will need :
 - At least 4 Gb of memory on your NAS 
 - DSM 7 and braswell architecture
 
-To install Dawn-of-Light package, add the URL http://digital.box.free.fr/dsm7 in the packages source preferences under DSM7.
+To install Dawn-of-Light package, add the URL https://digitalboxweb.000webhostapp.com/dsm7 in the packages source preferences under DSM7.
 
 If your model of NAS is braswell based, you should see the package available in the community tab : 
 
