@@ -43,7 +43,7 @@ As a prerequisite, you will need :
 - MariaDB installed (standard package available)
 - Dotnet 6 installed (package available from https://synocommunity.com/packages)
 - At least 4 Gb of memory on your NAS 
-- DSM 7 and braswell architecture
+- DSM 7 
 
 To install Dawn-of-Light package, add the URL https://digitalbox.go.zd.fr/ in the packages source preferences under DSM7.
 
