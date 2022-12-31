@@ -55,3 +55,4 @@
 + [Color item codes](http://herald.uthgard.net/daoc/list.php?view=item%20colors) 
 + [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay
 + [Mob models](http://losojos-001-site1.btempurl.com/ModelViewer/MobModels) to have the model ids for the mobs
++ [Map Generator](https://www.redblobgames.com/maps/mapgen4/) Create a 2048x2048 terrain map
