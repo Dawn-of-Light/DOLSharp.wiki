@@ -58,4 +58,4 @@
 + [Map Generator](https://www.redblobgames.com/maps/mapgen4/) to create a 2048x2048 terrain map
 + [Uthgard OpenSource](https://github.com/thekroko/uthgard-opensource) including ZoneEditor and Tajendi2 DMM file
 + [MPK plugin for 7Zip](https://github.com/jeremv42/7-Zip/releases/tag/v0.1.0) to open mpk files directly with 7Zip tool
-+ [DAoCMPAK Manager](http://www.dolserver.net/releases/files/DAoC%20MPAK%20Package%20Manager.zip) to manager mpk files
++ [DAoCMPAK Manager](http://www.dolserver.net/releases/files/DAoC%20MPAK%20Package%20Manager.zip) to manage mpk files
