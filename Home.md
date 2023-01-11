@@ -59,3 +59,4 @@
 + [Uthgard OpenSource](https://github.com/thekroko/uthgard-opensource) including ZoneEditor and Tajendi2 DMM file
 + [MPK plugin for 7Zip](https://github.com/jeremv42/7-Zip/releases/tag/v0.1.0) to open mpk files directly with 7Zip tool
 + [DAoCMPAK Manager](http://www.dolserver.net/releases/files/DAoC%20MPAK%20Package%20Manager.zip) to manage mpk files
++ [Nifskope](https://github.com/niftools/nifskope/releases) to visualize/modify NIFs
