@@ -35,8 +35,9 @@
 + [Jump points](Jump-points)
 + [Gloc and loc conversion](Gloc-and-loc-conversion)
 
-## Coding : 
+## Development
 
++ [DOL Coding Guidelines](DOL-Coding-Guidelines)
 + [Git CLI Setup and Workflows](GitBashIntro)
 + [Unit Testing](Unit-Testing)
 + [Game Server Scripts](GameServerScripts)
@@ -44,7 +45,7 @@
 + [Attributes Handlers](Attributes)
 + [Debugging](Debugging-the-server)
 
-## Tools & ressources : 
+## Tools & Resources
 
 + [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts)
 + [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html)
