@@ -1,8 +1,6 @@
-# DOL Coding Guidelines
-
 These guidelines serve to improve readability, maintainability and standardization.
 
-## Mandatory
+# Mandatory
 * Capitalize classes, methods and properties (`PascalCase`). Members start with lower case (`camelCase`).
 
 * Prefix interfaces with an `I` (i.e. `IInterface`)
@@ -36,11 +34,11 @@ if (condition)
 * Do **not** use abbreviations except for very common ones like <code>DB</code> or <code>ID</code>
 
 
-## Highly Recommended
+# Highly Recommended
 <ul>
 <li> use 4 spaces for each indentation (only for new code!)
 </ul>
 
-## Rule of Thumb
+# Rule of Thumb
 
 * <details><summary>Names can be longer the narrower the scope.</summary> Examples for almost no restrictions in terms of name length are temporary variables and test method names</details>
