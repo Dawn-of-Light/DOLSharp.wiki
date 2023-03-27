@@ -8,7 +8,6 @@
 ## Server setup (Sqlite option)
 
 + [Database creation & content](Database-creation-sqlite)
-+ [Server release](Server-release-sqlite)
 
 ## Server setup (MariaDB option)
 
