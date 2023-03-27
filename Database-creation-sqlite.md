@@ -4,9 +4,20 @@ The data storage for the DOL server requires a database : the one which will be 
 
 The first step is install Sqlite tool on your system.
 
-Then upload the database content from Eve-of-Darkness GitHub and execute the SQL file : 
+Go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
+
+Check the [latest release](https://github.com/Eve-of-Darkness/db-public/releases) defined for this repo and download the file named "public-db.mysql.sql.7z"
+
+Extract this archive in a dedicated directory.
+
+A file named "public-db.mysql.sql" should be created in this folder once the extraction is completed.
+
+Populate the "dol" database with this file by launching the below sqlite command : 
 
 sqlite3.exe dol.sqlite3.db ".read public-db.sqlite.sql"
+
+After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
+
 
 ## On MacOS or Linux
 
@@ -21,7 +32,7 @@ Extract this archive in a dedicated directory :
 
 A file named "public-db.mysql.sql" should be created in this folder once the extraction is completed.
 
-Populate the "dol" database with this file : 
+Populate the "dol" database with this file by launching the below sqlite command : 
 
     cat public-db.sqlite.sql | sqlite3 dol.sqlite3.db
 
