@@ -5,7 +5,7 @@
 + [DOL history](History)
 + [DOL Components](Components)
 
-## Initial server setup
+## Server setup (MariaDB option)
 
 + [Database creation](Database-creation)
 + [Database content](Database-content)
