@@ -14,7 +14,7 @@ A file named "public-db.mysql.sql" should be created in this folder once the ext
 
 Populate the "dol" database with this file by launching the below sqlite command : 
 
-sqlite3.exe dol.sqlite3.db ".read public-db.sqlite.sql"
+    sqlite3.exe dol.sqlite3.db ".read public-db.sqlite.sql"
 
 After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
 
