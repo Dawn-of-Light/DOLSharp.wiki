@@ -14,7 +14,7 @@
 
 + [Database creation](Database-creation)
 + [Database content](Database-content)
-+ [Server release](Server-release)
++ [Server release](Server-release-(MariaDB-option))
 + [Database link](Database-link)
 
 ## Server launch & access
