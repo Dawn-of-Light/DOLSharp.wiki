@@ -64,7 +64,7 @@ By default, the account will be automatically created the first time you logged 
 
 Click on "Play!".<br>
 
-If everything is OK, you should see the corresponding client version displayed at the top of the screen (1.125) without any error message : 
+If everything is OK, you should see the corresponding client version displayed at the top of the screen without any error message : 
 
 ![Portal-9](https://user-images.githubusercontent.com/57635141/131879997-dc75ab10-efba-483f-beb5-591997b7ed45.PNG)
 
