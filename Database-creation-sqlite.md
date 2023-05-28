@@ -6,11 +6,11 @@ The first step is install Sqlite tool on your system.
 
 Go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
 
-Check the [latest release](https://github.com/Eve-of-Darkness/db-public/releases) defined for this repo and download the file named "public-db.mysql.sql.7z"
+Check the [latest release](https://github.com/Eve-of-Darkness/db-public/releases) defined for this repo and download the file named "public-db.sqlite.sql.7z"
 
 Extract this archive in a dedicated directory.
 
-A file named "public-db.mysql.sql" should be created in this folder once the extraction is completed.
+A file named "public-db.sqlite.sql" should be created in this folder once the extraction is completed.
 
 Populate the "dol" database with this file by launching the below sqlite command : 
 
@@ -25,12 +25,12 @@ The first step is install Sqlite tool on your system.
 
 Then to populate the database, you need first to go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
 
-Check the [latest release](https://github.com/Eve-of-Darkness/db-public/releases) defined for this repo and download the file named "public-db.mysql.sql.7z"
+Check the [latest release](https://github.com/Eve-of-Darkness/db-public/releases) defined for this repo and download the file named "public-db.sqlite.sql.7z"
 
 Extract this archive in a dedicated directory : 
-    7z x public-db.mysql.sql.7z
+    7z x public-db.sqlite.sql.7z
 
-A file named "public-db.mysql.sql" should be created in this folder once the extraction is completed.
+A file named "public-db.sqlite.sql" should be created in this folder once the extraction is completed.
 
 Populate the "dol" database with this file by launching the below sqlite command : 
 
