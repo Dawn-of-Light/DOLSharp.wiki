@@ -15,8 +15,7 @@ Click on the latest release available and download the <b>"DOLServer_Release.zip
 Extract this archive file in a dedicated directory for your DOL server.
 ___
 
-## ![mono](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/7f11ec16-b2d1-4c97-bcb8-4d4d901b3f88)
- Old release for mono
+## ![mono](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/7f11ec16-b2d1-4c97-bcb8-4d4d901b3f88) Old release for mono
 
 Click on the latest release available and download the <b>"DOLServer_net45_Debug.zip"</b> : 
 
