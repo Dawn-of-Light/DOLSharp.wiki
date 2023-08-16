@@ -2,7 +2,7 @@ The final step for the server is to connect to the DOL database previously creat
 
 ## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf) On Windows10
 
-Go into the DOL release directory extracted in the previous step and launch the program "DOLConfig.exe" : 
+Go into the DOL release directory extracted in the previous step and in the "config" directory launch the program "DOLConfig.exe" : 
 
 [[/images/link-1.png]]
 
