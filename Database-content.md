@@ -17,7 +17,8 @@ In the file menu, select "Execute an SQL file" and indicate the sql file "public
 
 [[/images/db-4.png]]
 
-After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
+> [!NOTE]
+> After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
 
 
 ## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) On Linux 
@@ -35,7 +36,9 @@ Populate the "dol" database with this file :
 
     mysql -u root -p -b dol < ./public-db.mysql.sql
 
-After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server :)
+> [!NOTE]
+> After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
+
 
 
 ## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) On MacOS 
@@ -54,5 +57,6 @@ Populate the "dol" database with this file :
 
     mysql -u root -p -b dol < ./public-db.mysql.sql
 
-After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server :)
+> [!NOTE]
+> After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
 
