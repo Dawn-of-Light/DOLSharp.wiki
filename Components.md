@@ -8,7 +8,7 @@ Dawn of Light (DOL) server is composed of the below components :
 
 ## Client side
 
-[[/images/daoc.png]]
+![daoc](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/cd073b53-715e-49af-aa0b-8c6be460341e)
 
 The DOL client requires two components to work : 
 - The game client : the actual Dark Age of Camelot (DAOC) official game. This one is available free to download on the DAOC website
