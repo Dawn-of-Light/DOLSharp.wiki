@@ -2,7 +2,7 @@ You will need two components to install the client :
 - The DAOC official game (freely downloadable) 
 - The DAOC portal program
 
-## Connect from Windows10
+## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf) Connect from Windows10
 
 ### Installation
 
@@ -94,12 +94,14 @@ The below information must be indicated : <br>
 - myaccount : the account to use to log in
 - mypass : the account's password 
 
+___
 
-## Connect from Linux 
+## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) Connect from Linux 
 
 Wine or PlayOnLinux can be used for that purpose
+___
 
-## Connect from MacOS 
+## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) Connect from MacOS 
 
 Wine32on64 will be needed on MacOS equal or above to Mojave : https://github.com/Gcenx/homebrew-wine
 
