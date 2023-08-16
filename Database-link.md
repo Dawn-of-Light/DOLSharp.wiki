@@ -14,7 +14,7 @@ In the Database tab, you need to indicate the username "root" and his password t
 
 [[/images/link-2.png]]
 
-Once done, click the "Test" button and they are ok, validate your settings with the "Save configuration" button.
+Once done, click the "Test connection" button and they are ok, validate your settings with the "Save configuration" button.
 
 Your server is now ready to be launched !
 
