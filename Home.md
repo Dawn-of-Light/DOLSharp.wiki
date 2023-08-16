@@ -6,6 +6,10 @@
 + [DOL history](History)
 + [DOL Components](Components)
 
+
+## Getting started
++ [Requirements](Requirements)
+
 ## Server setup (Sqlite option)
 
 + [Database creation & content](Database-creation-sqlite)
