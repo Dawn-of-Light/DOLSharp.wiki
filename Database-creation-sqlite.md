@@ -15,7 +15,14 @@ A file named "public-db.sqlite.sql" should be created in this folder once the ex
 
 Populate the "dol" database with this file by launching the below sqlite command : 
 
-    sqlite3.exe dol.sqlite3.db ".read public-db.sqlite.sql"
+    sqlite3.exe dol.sqlite3.db 
+
+In the sql prompt type : 
+
+    .dbconfig dqs_ddl on
+    .dbconfig dqs_dml on
+    .read public-db.sqlite.sql
+    .quit
 
 > [!NOTE]
 > After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
