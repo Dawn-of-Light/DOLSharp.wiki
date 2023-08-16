@@ -2,7 +2,9 @@ We are now ready to launch our server.
 
 ## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf) On Windows10
 
-Go in the release directory of your DOL server and launch the program "DOLServer.bat".
+Go in the release directory of your DOL server and launch the server : 
+
+    DOLServer.bat
 
 A DOS console should appear and after a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine : 
 
@@ -15,7 +17,7 @@ ___
 
 Go in the release directory of your DOL server and launch the program "DOLServer" via dotnet command : 
 
-    dotnet DOLServer.dll
+    DOLServer.sh
 
 After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
 
@@ -26,7 +28,7 @@ ___
 
 Go in the release directory of your DOL server and launch the program "DOLServer" via dotnet command : 
 
-    dotnet DOLServer.dll
+    DOLServer.sh
 
 After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine. 
 
