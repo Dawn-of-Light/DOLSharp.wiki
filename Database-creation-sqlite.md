@@ -18,6 +18,7 @@ Populate the "dol" database with this file by launching the below sqlite command
 
 After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
 
+___
 
 ## On MacOS or Linux
 
