@@ -1,7 +1,7 @@
 Now that the database is created, we need to fill it with content data. 
 The public DB from Eve-of-Darkness github will be the golden source for that.
 
-## On Windows 10
+## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf) On Windows 10
 
 Go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
 
@@ -20,7 +20,7 @@ In the file menu, select "Execute an SQL file" and indicate the sql file "public
 After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
 
 
-## On Linux 
+## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) On Linux 
 
 To populate the database, you need first to go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
 
@@ -38,7 +38,7 @@ Populate the "dol" database with this file :
 After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server :)
 
 
-## On MacOS 
+## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) On MacOS 
 
 
 To populate the database, you need first to go into the [Eve-of-Darkness/public-db](https://github.com/Eve-of-Darkness/db-public) github repo.
