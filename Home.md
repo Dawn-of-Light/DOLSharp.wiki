@@ -18,7 +18,7 @@
 + [Server release](Server-release-(MariaDB-option))
 + [Database link](Database-link)
 
-## Server launch & access
+## Server launch & client access
 
 + [Launching the server](Launching-the-server)
 + [Client connection](Client-connection)
