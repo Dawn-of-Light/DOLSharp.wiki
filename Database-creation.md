@@ -2,7 +2,7 @@ The data storage for the DOL server requires a database : the one which will be 
 
 Note : as of today, the preferred version to be used for DOL is MariaDB 10.2.14. Indeed if you intend to use DOLToolBox, the MariaDB versions above this version will not be compatible with this tool. 
 
-## On Windows 10
+## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf)  On Windows 10
 
 The first step is to [download MariaDB 10.2.14 Server](https://downloads.mariadb.org/mariadb/10.2.14/) and to install the program : 
 
@@ -35,8 +35,9 @@ In the next screen, indicate the database name "dol" with the characterset "ut8_
 [[/images/mariadb-6.png]]
 
 That's it, your DOL database has been created !
+___
 
-## On Linux 
+## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) On Linux 
 
 The first step is to install MariaDB : 
 
@@ -105,7 +106,9 @@ Now you can create the "dol" database :
 
 That's all !
 
-## On MacOS 
+___
+
+## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) On MacOS 
 
 Download and install MariaDB via homebrew : 
 
