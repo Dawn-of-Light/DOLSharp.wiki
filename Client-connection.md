@@ -24,6 +24,7 @@ That's it ! We are now ready for the setup.<br>
 Go to your Dark Age of Camelot install directory and rename the existing "game.dll" to "game-1128.dll". Then copy the new dll from the download to the "game.dll" of your Dark Age of Camelot folder. <br>
 
 <br>
+___
 
 ### Setup
 
