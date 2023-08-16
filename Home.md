@@ -13,13 +13,13 @@
 ## Server setup (Sqlite option)
 
 + [Database creation & content](Database-creation-sqlite)
-+ [Server release](Server-release-(Sqlite-option))
++ [Download server release](Server-release-(Sqlite-option))
 
 ## Server setup (MariaDB option)
 
 + [Database creation](Database-creation)
 + [Database content](Database-content)
-+ [Server release](Server-release-(MariaDB-option))
++ [Download server release](Server-release-(MariaDB-option))
 + [Database link](Database-link)
 
 ## Server launch & client access
