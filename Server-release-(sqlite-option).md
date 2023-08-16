@@ -15,5 +15,5 @@ Click on the latest release available and download the <b>"DOLServer_Release.zip
 Extract this archive file in a dedicated directory for your DOL server.
 
 > [!IMPORTANT]
-> Complete the server installation by copying the dol.sqlite3.db database into this dedicated directory.
+> Complete the server installation by copying the dol.sqlite3.db database from the previous step into this dedicated directory.
 
