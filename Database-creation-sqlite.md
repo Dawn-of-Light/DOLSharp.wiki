@@ -23,7 +23,7 @@ Populate the "dol" database with this file by launching the below sqlite command
 
 ___
 
-## On MacOS or Linux
+## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/0d85d381-6375-464b-8932-0ce38ea76eff) On MacOS or Linux
 
 The first step is install Sqlite tool on your system.
 
