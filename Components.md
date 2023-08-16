@@ -1,6 +1,6 @@
 ## Server side
 
-[[/images/DOL.png]]
+![DawnOfLight](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/57600027-7ef5-40bb-b4a4-7d831648c028)
 
 Dawn of Light (DOL) server is composed of the below components : 
 - The game server : the engine which accepts logins and integrate the various game activities (combat, weather, ...)
