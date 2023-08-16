@@ -24,7 +24,6 @@ That's it ! We are now ready for the setup.<br>
 Go to your Dark Age of Camelot install directory and rename the existing "game.dll" to "game-1128.dll". Then copy the new dll from the download to the "game.dll" of your Dark Age of Camelot folder. <br>
 
 <br>
-
 ___
 
 ### Setup
@@ -81,6 +80,7 @@ Well done, you can now select your realm and create your first character !
 
 Please note you can create until 10 characters per realm with your account.<br>
 
+___
 
 ### Alternative method to DAOC Portal GUI
 
