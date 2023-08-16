@@ -1,6 +1,6 @@
 # Welcome to the DOL Server wiki!
 
-## General information
+## About
 
 + [DOL history](History)
 + [DOL Components](Components)
