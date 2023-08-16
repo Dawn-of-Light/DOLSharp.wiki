@@ -26,7 +26,7 @@ Extract this archive file in a dedicated directory for your DOL server.
 
 ___
 
-## ![nas](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/1a600c38-3cb4-48f5-91a0-96d8a8266918) Release for NAS Synology
+## ![nas](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/f981a499-957e-41a7-a7e2-bd8332220dc2) Release for NAS Synology
 
 As a prerequisite, you will need : 
 - MariaDB installed (standard package available)
