@@ -10,7 +10,8 @@ You need to define a password for the admin of the database server :
 
 [[/images/mariadb-2.png]]
 
-Note this password carefully :)
+> [!IMPORTANT]
+> Note this password carefully :)
 
 Once the installation of the server is completed, you should have a new shortcut available for the HeidiSQL tool : 
 
