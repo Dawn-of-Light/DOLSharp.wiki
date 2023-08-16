@@ -1,6 +1,6 @@
 The final step for the server is to connect to the DOL database previously created.
 
-## On Windows10
+## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf) On Windows10
 
 Go into the DOL release directory extracted in the previous step and launch the program "DOLConfig.exe" : 
 
@@ -18,7 +18,9 @@ Once done, validate your settings with the "Save configuration" button.
 
 Your server is now ready to be launched !
 
-## On Linux 
+___
+
+## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) On Linux 
 
 
 Go into the DOL release directory extracted in the previous step.
@@ -65,8 +67,9 @@ Else you will have to indicate the local IP address of your machine where the DO
 
 Your server is now ready to be launched !
 
+___
 
-## On MacOS
+## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) On MacOS
 
 Create the "config" directory and inside this folder, edit the "serverconfig.xml" file in the "config" directory as below : 
 
