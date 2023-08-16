@@ -2,7 +2,7 @@ The data storage for the DOL server requires a database : the one which will be 
 
 ## ![win](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8eef216c-58da-4524-ae7d-f510c66e2cbf)  On Windows 10
 
-The first step is to [download MariaDB 10.2.14 Server](https://mariadb.org/download/) and to install the program : 
+The first step is to [download MariaDB 10.11 Server](https://mariadb.org/download/) and to install the program : 
 
 [[/images/mariadb-1.png]]
 
