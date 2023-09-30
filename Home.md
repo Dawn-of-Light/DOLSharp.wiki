@@ -70,4 +70,5 @@
 + [Uthgard OpenSource](https://github.com/thekroko/uthgard-opensource) including ZoneEditor and Tajendi2 DMM file
 + [MPK plugin for 7Zip](https://github.com/jeremv42/7-Zip/releases) to open mpk files directly with 7Zip tool
 + [DAoCMPAK Manager](http://www.dolserver.net/releases/files/DAoC%20MPAK%20Package%20Manager.zip) to manage mpk files ([alternative link](https://www.mediafire.com/file/zabkj6psturtiq4/DAoC_MPAK_Manager.zip/file))
++ [DAOC Packet logger](https://www.mediafire.com/file/auf65umbzrprg0i/DAOC_PacketLogger_114.zip/file) to use for private server
 + [Nifskope](https://github.com/niftools/nifskope/releases) to visualize/modify NIFs
