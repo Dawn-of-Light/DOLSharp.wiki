@@ -60,6 +60,7 @@
 + [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts)
 + [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html)
 + [DOL ToolBox](https://github.com/Dawn-of-Light/DOLToolbox)
++ [OpenDataquest](https://github.com/DigitalBox98/OpenDataquest)
 + [Excidio Charplaner](http://www.excidio.net/charplaner/)
 + [Uthgard Charbuilder](http://play.nixian.eu/index.php?page=charbuilder) oriented for 1.65
 + [Moras Equipment Planer](https://github.com/DigitalBox98/Moras.Net/releases) for spellcraft 
