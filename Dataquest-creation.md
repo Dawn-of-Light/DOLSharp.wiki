@@ -195,4 +195,4 @@ Step 2
 
 The download of this tool is [available here](https://github.com/Dawn-of-Light/DOLToolbox/releases).
 
-
+In addition to DOLToolBox, a LibreCalc tool for dataquest creation is also available at the [OpenDataquest Repo](https://github.com/DigitalBox98/OpenDataquest)
