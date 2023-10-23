@@ -141,7 +141,11 @@ The XP points are added to the current total XP points of the character :
 
 &lt;Player&gt; : to indicate the name of the player <br>
 &lt;Class&gt; : to indicate the class of the player <br>
- 
+&lt;Race&gt; : player race name <br>
+&lt;RealmTitle&gt; : The current Realm Title of the player <br>
+&lt;Guild&gt; : The guild name of the player <br>
+&lt;Title&gt; : The title the player has decided to display <br><br>
+
 
 # Refresh the quest information on the server 
 
