@@ -57,14 +57,14 @@
 
 ## Tools & Resources
 
-+ [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts)
-+ [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html)
-+ [DOL ToolBox](https://github.com/Dawn-of-Light/DOLToolbox)
-+ [OpenDataquest](https://github.com/DigitalBox98/OpenDataquest)
-+ [Excidio Charplaner](http://www.excidio.net/charplaner/)
++ [DOL ToolBox](https://github.com/Dawn-of-Light/DOLToolbox) DOLToolbox 
++ [OpenDataquest](https://github.com/DigitalBox98/OpenDataquest) dataquest sharing project 
++ [Loki1976 custom scripts](https://github.com/Loki1976/DOL-Custom-Scripts) additional scripts 
++ [DOL Class Documentation](http://www.dolserver.net/doc/annotated.html) class documentation
++ [Excidio Charplaner](http://www.excidio.net/charplaner/) character builder
 + [Uthgard Charbuilder](http://play.nixian.eu/index.php?page=charbuilder) oriented for 1.65
 + [Moras Equipment Planer](https://github.com/DigitalBox98/Moras.Net/releases) for spellcraft 
-+ [Color item codes](http://herald.uthgard.net/daoc/list.php?view=item%20colors) 
++ [Color item codes](http://herald.uthgard.net/daoc/list.php?view=item%20colors) for color codes
 + [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay
 + [Mob models](http://losojos-001-site1.btempurl.com/ModelViewer/MobModels) to have the model ids for the mobs
 + [Map Generator](https://www.redblobgames.com/maps/mapgen4/) to create a 2048x2048 terrain map
