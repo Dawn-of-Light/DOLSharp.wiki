@@ -44,7 +44,7 @@ Go in the release directory of your DOL server and launch the program "DOLServer
 
 After a few minutes the message "GameServer is now open for connections!" is displayed to confirm the server is running fine : 
 
-![Uploading linux-launch-1.png…]()
+![linux-launch-1](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/18849740-2ab6-43da-8d46-4abb9a884421)
 
 Great job !
 
