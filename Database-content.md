@@ -15,7 +15,7 @@ Open HeidiSQL and connect to your DOL database.
 
 In the file menu, select "Execute an SQL file" and indicate the sql file "public-db.mysql.sql".
 
-[[/images/db-4.png]]
+![db-4](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fbb24846-9822-44bf-b5b5-e229a98f8207)
 
 > [!NOTE]
 > After a few minutes, your database is populated with all the data for NPC, items, spells, etc which are used by the DOL server.
