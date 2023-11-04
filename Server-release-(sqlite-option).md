@@ -4,7 +4,7 @@ We have the database created with our server data content in it. The next step i
 
 Go to the [DOL github repo](https://github.com/Dawn-of-Light/DOLSharp) where you should find a release section : 
 
-[[/images/dol-1.png]]
+![dol-1](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/ecc8b7f6-9595-49a1-a234-36ee22c62c19)
 
 Click on the latest release available and download the <b>"DOLServer_Release.zip"</b> : 
 
