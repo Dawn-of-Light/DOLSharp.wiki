@@ -4,7 +4,7 @@ The final step for the server is to connect to the DOL database previously creat
 
 Go into the DOL release directory extracted in the previous step and in the "config" directory launch the program "DOLConfig.exe" : 
 
-[[/images/link-1.png]]
+![link-1](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/e84689fa-512a-4b5d-8a77-5da7a6615b47)
 
 If you intend to have your client and server on the same machine for testing purpose, you can keep "IP Address" to "0.0.0.0". 
 
@@ -12,7 +12,7 @@ Else you will have to indicate the local IP address of your machine where the DO
 
 In the Database tab, you need to indicate the username "root" and his password to access your MariaDB database. You have also to select the "Database type" to "MySQL" : 
 
-[[/images/link-2.png]]
+![link-2](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/58fc0619-c80a-4034-bca5-d06819449433)
 
 Once done, click the "Test connection" button and they are ok, validate your settings with the "Save configuration" button.
 
