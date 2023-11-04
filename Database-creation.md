@@ -4,18 +4,18 @@ The data storage for the DOL server requires a database : the one which will be 
 
 The first step is to [download MariaDB 10.11 Server](https://mariadb.org/download/) and to install the program : 
 
-[[/images/mariadb-1.png]]
+![mariadb-1](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/c238282b-c53c-4bda-a0d7-e8ca6e5cd0d6)
 
 You need to define a password for the admin of the database server : 
 
-[[/images/mariadb-2.png]]
+![mariadb-2](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/066eb63c-aca6-4175-8ce1-93eaa3c720a2)
 
 > [!IMPORTANT]
 > Note this password carefully :)
 
 Once the installation of the server is completed, you should have a new shortcut available for the HeidiSQL tool : 
 
-[[/images/mariadb-3.png]]
+![mariadb-3](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/8fb3005a-50e8-4324-b37d-9a2761a37e15)
 
 This tool will be useful for the next steps.
 
@@ -23,15 +23,15 @@ Launch HeidiSQL in order to create a new database for DOL.
 
 Connect to your MariaDB server, via the user "root" and the password defined previously. Please note the type of network must be "MariaDB or MySQL" for this session : 
 
-[[/images/mariadb-4.png]]
+![mariadb-4](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/c25a1143-9295-4e8d-8b0c-653aa7e20918)
 
 Once connected, click on your curent session and right-clic to select the menu "Create a new > Database" : 
 
-[[/images/mariadb-5.png]]
+![mariadb-5](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/a63d4cf6-6a36-48cb-8311-28a9951ee037)
 
 In the next screen, indicate the database name "dol" with the characterset "ut8_general_ci" and validate : 
 
-[[/images/mariadb-6.png]]
+![mariadb-6](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/37e85181-e854-4192-90ba-dd1365c32090)
 
 That's it, your DOL database has been created !
 ___
