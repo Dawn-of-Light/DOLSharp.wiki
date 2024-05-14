@@ -71,6 +71,8 @@ ___
 
 ## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) On MacOS
 
+Go into the DOL release directory extracted in the previous step.
+
 Create the "config" directory and inside this folder, edit the "serverconfig.xml" file in the "config" directory as below : 
 
     <?xml version="1.0" standalone="yes"?>
