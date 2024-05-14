@@ -111,7 +111,7 @@ ___
 
 Download and install MariaDB via homebrew : 
 
-    brew install mariadb@10.2
+    brew install mariadb@10.4
     echo 'export PATH="/usr/local/opt/mariadb@10.2/bin:$PATH"' >> ~/.bash_profile
     . ~/.bash_profile
     echo 'export PATH="/usr/local/opt/mariadb@10.2/bin:$PATH"' >> ~/.zprofile
