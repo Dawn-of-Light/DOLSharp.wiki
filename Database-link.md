@@ -31,7 +31,7 @@ Create the "config" directory and inside this folder, edit the "serverconfig.xml
     <root>
       <Server>
         <Port>10300</Port>
-        <IP>192.168.1.42</IP>
+        <IP>127.0.0.1</IP>
         <RegionIP>0.0.0.0</RegionIP>
         <RegionPort>10400</RegionPort>
         <UdpIP>0.0.0.0</UdpIP>
@@ -79,7 +79,7 @@ Create the "config" directory and inside this folder, edit the "serverconfig.xml
     <root>
       <Server>
         <Port>10300</Port>
-        <IP>192.168.1.42</IP>
+        <IP>127.0.0.1</IP>
         <RegionIP>0.0.0.0</RegionIP>
         <RegionPort>10400</RegionPort>
         <UdpIP>0.0.0.0</UdpIP>
