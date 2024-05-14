@@ -156,7 +156,7 @@ Restart the database server :
 
 Now you can create the "dol" database : 
 
-    mysql -u root -p
+    sudo mysql -u root -p
     create database dol;
     exit;
 
