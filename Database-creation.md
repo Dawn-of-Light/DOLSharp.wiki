@@ -139,9 +139,9 @@ Auto start the service :
 
     brew services start mariadb@10.4
 
-Complete the password setup as below : 
+Complete the password setup as below (do not enter any password with first launch of mysql) : 
 
-    mysql -u root -p
+    sudo mysql -u root -p
     use mysql;
     alter user 'root'@'localhost' identified via mysql_native_password;
     alter user 'root'@'localhost' identified by 'mypass';
