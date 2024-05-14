@@ -112,9 +112,9 @@ ___
 Download and install MariaDB via homebrew : 
 
     brew install mariadb@10.4
-    echo 'export PATH="/usr/local/opt/mariadb@10.2/bin:$PATH"' >> ~/.bash_profile
+    echo 'export PATH="/usr/local/opt/mariadb@10.4/bin:$PATH"' >> ~/.bash_profile
     . ~/.bash_profile
-    echo 'export PATH="/usr/local/opt/mariadb@10.2/bin:$PATH"' >> ~/.zprofile
+    echo 'export PATH="/usr/local/opt/mariadb@10.4/bin:$PATH"' >> ~/.zprofile
     . ~/.zprofile
 
 Edit the file "/usr/local/etc/my.cnf" and add the below lines : 
@@ -137,7 +137,7 @@ Edit the file "/usr/local/etc/my.cnf" and add the below lines :
 
 Auto start the service : 
 
-    brew services start mariadb@10.2
+    brew services start mariadb@10.4
 
 Complete the password setup as below : 
 
@@ -152,7 +152,7 @@ Where 'mypass' is your root password
 
 Restart the database server : 
 
-    brew services restart mariadb@10.2 
+    brew services restart mariadb@10.4 
 
 Now you can create the "dol" database : 
 
