@@ -109,6 +109,10 @@ ___
 
 Wine32on64 will be needed on MacOS equal or above to Mojave : https://github.com/Gcenx/homebrew-wine
 
+Once wine is installed, copy the connect.exe command into the system main directory ($HOME/.wine/drive_c/) and the DAOC client can be launched with : 
+
+`wine connect.exe "<dll directory location>" 127.0.0.1 user password`
+
 You can also use PlayOnMac but it requires some tricks :)
 
 
