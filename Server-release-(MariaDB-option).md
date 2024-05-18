@@ -30,7 +30,7 @@ ___
 
 As a prerequisite, you will need : 
 - MariaDB installed (standard package available)
-- Dotnet 6 installed (package available from https://synocommunity.com/packages)
+- Dotnet 8 installed (package available from https://synocommunity.com/packages)
 - At least 4 Gb of memory on your NAS 
 - DSM 7 
 
