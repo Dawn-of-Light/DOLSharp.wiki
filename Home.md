@@ -66,6 +66,7 @@
 + [Moras Equipment Planer](https://github.com/DigitalBox98/Moras.Net/releases) for spellcraft 
 + [Color item codes](http://herald.uthgard.net/daoc/list.php?view=item%20colors) for color codes
 + [Camelot Insider](https://camelotinsider.wordpress.com/) some useful information about the gameplay
++ [DAOC Interactive Maps](https://camelotinsider.github.io/interactive_maps.html) interactive maps for DAOC zones
 + [Mob models](http://losojos-001-site1.btempurl.com/ModelViewer/MobModels) to have the model ids for the mobs
 + [Map Generator](https://www.redblobgames.com/maps/mapgen4/) to create a 2048x2048 terrain map
 + [Uthgard OpenSource](https://github.com/thekroko/uthgard-opensource) including ZoneEditor and Tajendi2 DMM file
