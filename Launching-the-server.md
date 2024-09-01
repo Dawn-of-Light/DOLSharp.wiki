@@ -11,6 +11,12 @@ A DOS console should appear and after a few minutes the message "GameServer is n
 [[/images/launch-1.png]]
 
 Nice job !
+
+If your server is stopped after the "Current UPnP mappings" message in the log, then you will need to deactivate the UPnP setup.<br>
+In the config/server.xml, change the below setup to False:  
+
+`Setting <EnableUPnP>False</EnableUPnP>`
+
 ___
 
 ## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f)  On Linux (dotnet)
