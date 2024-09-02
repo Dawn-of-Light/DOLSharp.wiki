@@ -15,7 +15,7 @@ Nice job !
 If your server is stopped after the "Current UPnP mappings" message in the log, then you will need to deactivate the UPnP setup.<br>
 In the config/server.xml, change the below setup to False:  
 
-`Setting <EnableUPnP>False</EnableUPnP>`
+`<EnableUPnP>False</EnableUPnP>`
 
 ___
 
