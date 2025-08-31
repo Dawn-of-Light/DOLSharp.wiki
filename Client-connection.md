@@ -102,7 +102,7 @@ ___
 
 ## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) Connect from Linux 
 
-Wine or PlayOnLinux can be used for that purpose
+Wine or Lutris can be used for that purpose
 ___
 
 ## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) Connect from MacOS 
