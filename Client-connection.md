@@ -103,6 +103,15 @@ ___
 ## ![debian](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/fefc514d-e1c4-4c33-9705-53e5bb354b8f) Connect from Linux 
 
 Wine or Lutris can be used for that purpose
+
+In order to use "connect.exe", install first dotnet40
+
+`winetricks dotnet40`
+
+Then put the connect.exe and game-1125.dll files into the DAOC game folder, and then connect to the server:
+
+`wine connect.exe game-1125.dll <server IP> user password`
+
 ___
 
 ## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) Connect from MacOS 
@@ -111,7 +120,7 @@ Wine32on64 will be needed on MacOS equal or above to Mojave : https://github.com
 
 Once wine is installed, copy the connect.exe command into the system main directory ($HOME/.wine/drive_c/) and the DAOC client can be launched with : 
 
-`wine connect.exe "<dll directory location>" 127.0.0.1 user password`
+`wine connect.exe "<dll directory location>" <server IP> user password`
 
 You can also use PlayOnMac but it requires some tricks :)
 
