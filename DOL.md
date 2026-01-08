@@ -4,4 +4,4 @@ DOL stands for "Dawn of Light" : it's a Dark Age of Camelot open source server e
 
 We have created from scratch a server framework with database, packet and server logic.<br>
 
-The DOL server is a .Net 6.0 application that emulates a DAoC server.
+The DOL server is a .Net application that emulates a DAoC server.
