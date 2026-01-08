@@ -49,6 +49,7 @@ After the installation, the setup must be completed as below :
 
 Define the password for the "root" user and reply to Y for each question : 
 
+    Switch to unix_socket authentication [Y/n] Y
     Set root password? [Y/n] Y
     Remove anonymous users? [Y/n] Y
     Disallow root login remotely? [Y/n] Y
