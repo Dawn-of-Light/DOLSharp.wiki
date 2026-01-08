@@ -116,6 +116,10 @@ Example of Lutris configuration:
 
 <img width="852" height="260" alt="lutris" src="https://github.com/user-attachments/assets/ada49653-438a-49c2-a950-3fdcb8773c5b" />
 
+Client launched from Debian/Lutris and connected to local Debian/MariaDB/DOL Server : 
+
+<img width="1026" height="807" alt="Capture d’écran du 2026-01-08 11-09-01" src="https://github.com/user-attachments/assets/7b59fe4f-9bfb-40e0-9ba7-6e0ff9e740fd" />
+
 
 ___
 
