@@ -112,6 +112,11 @@ Then put the connect.exe and game-1125.dll files into the DAOC game folder, and 
 
 `wine connect.exe game-1125.dll <server IP> user password`
 
+Example of Lutris configuration:
+
+<img width="852" height="260" alt="lutris" src="https://github.com/user-attachments/assets/ada49653-438a-49c2-a950-3fdcb8773c5b" />
+
+
 ___
 
 ## ![macos](https://github.com/Dawn-of-Light/DOLSharp/assets/57635141/6303a6dc-2125-493e-8610-cf3af4636c5e) Connect from MacOS 
