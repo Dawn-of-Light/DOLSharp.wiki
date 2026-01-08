@@ -1,4 +1,4 @@
-DOL server requires a machine (Windows, Linux, MacOS, ...) with .Net 8.0 installed and a database to work correctly.<br>
+DOL server requires a machine (Windows, Linux, MacOS, ...) with .Net 10.0 installed and a database to work correctly.<br>
 
 The database can be SQlite (quick setup) or MariaDB (more setup needed, but preferred solution).<br>
 
