@@ -15,7 +15,7 @@ Then, install the game on a dedicated folder on your machine (note: you don't ne
 
 The DAOC Portal installation requires some manual actions as explained below.<br>
 
-Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/12s7yvh604ot0lv/DAOC_Portal.zip/file)</b> (there's an MSI installer file available however the zip is the better solution). <br>
+Download the <b>[DAOC Portal client zip version](https://www.mediafire.com/file/edbbn4rhhcarrfd/[DAOC_Portal](https://www.mediafire.com/file/edbbn4rhhcarrfd/DAOC_Portal.zip/file).zip/file)</b> (there's an MSI installer file available however the zip is the better solution). <br>
 
 That's it ! We are now ready for the setup.<br>
 
