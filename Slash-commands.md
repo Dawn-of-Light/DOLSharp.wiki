@@ -89,6 +89,7 @@ The official commands from DAOC are available : [DAOC slash commands](https://da
 <br>
 <br><b>Command Mob :</b>
 <br>/mob create : Creates a Regular mob {Usually used for Signs}
+<br>/mob create DOL.GS.Keeps.GuardFighter : create a keep guard fighter
 <br>/mob model <ID> : Change the Model of the Mob
 <br>/mob kill : Kills the Mob
 <br>/mob remove : Removes The Mob From the DB
